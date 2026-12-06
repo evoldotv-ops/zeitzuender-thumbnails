@@ -1,0 +1,123 @@
+Zeitzünder F64 · Wohnen in der DDR der 80er: 30 Dinge, die heute undenkbar wären
+Quellen je Punkt (Primärquelle zuerst) und Sicherheit der Angabe. Stand 05.12.2026.
+
+Nr. 30 · Miete bis zum Fünfzehnten
+  Quelle: ZGB § 102
+  Sicherheit: hoch
+Nr. 29 · Zwei Wochen Kündigungsfrist
+  Quelle: ZGB § 120 Abs. 2
+  Sicherheit: hoch
+Nr. 28 · Beide Ehegatten sind Mieter
+  Quelle: ZGB § 100 Abs. 3
+  Sicherheit: hoch
+Nr. 27 · Waschmaschine oder Bügeleisen
+  Quelle: MDR Geschichte „Wohnungen der DDR“
+  Sicherheit: mittel
+Nr. 26 · Warmes Wasser aus dem Badeofen
+  Quelle: MDR „Wohnungen der DDR“; Wikipedia Badeofen; Wikipedia Wohnungsbesetzungen in der DDR
+  Sicherheit: mittel
+Nr. 25 · Hausgemeinschaft automatisch
+  Quelle: Wikipedia Hausgemeinschaft (nach Müller-Enbergs, bpb 1998); MDR
+  Sicherheit: mittel-hoch
+Nr. 24 · Subbotnik im Wohngebiet
+  Quelle: Wikipedia „Schöner unsere Städte und Gemeinden“; Gesetz über die örtlichen Volksvertretungen 1985
+  Sicherheit: hoch
+Nr. 23 · Werkzeug von der Wohnungsverwaltung
+  Quelle: ZGB § 95 Abs. 1, § 109; Wikipedia Mach mit
+  Sicherheit: hoch
+Nr. 22 · Stadtgas aus Braunkohle
+  Quelle: Wikipedia Stadtgas; Geschichte der deutschen Gasversorgung; Gasversorgung Sachsen Ost
+  Sicherheit: mittel-hoch
+Nr. 21 · Überall dieselbe Wohnung
+  Quelle: MDR Lexikon DDR-Wohnungsbau; Wikipedia WBS 70, Wohnungsbauprogramm
+  Sicherheit: hoch
+Nr. 20 · Der Professor neben dem Kranfahrer
+  Quelle: MDR Lexikon; Wikipedia Wohnungsbesetzungen
+  Sicherheit: mittel-hoch
+Nr. 19 · Kohleofen
+  Quelle: Knabe 2023 (nach Wohnungsstatistik); MDR Lexikon; Wikipedia Plattenbau
+  Sicherheit: mittel-hoch
+Nr. 18 · Toilette auf halber Treppe
+  Quelle: Knabe 2023; Wikipedia Wohnungsbesetzungen in der DDR
+  Sicherheit: mittel-hoch
+Nr. 17 · Heizung regelt man mit dem Fenster
+  Quelle: MDR Lexikon DDR-Wohnungsbau
+  Sicherheit: mittel-hoch
+Nr. 16 · Wohnung gegen Arbeitsstunden
+  Quelle: ZGB § 132; Wikipedia AWG; Knabe 2023
+  Sicherheit: mittel-hoch (Stundenzahl 80er offen: im Skript „Stunden“ ohne Zahl für 80er)
+Nr. 15 · Tauschen nur mit Stempel
+  Quelle: ZGB §§ 126, 127
+  Sicherheit: hoch
+Nr. 14 · Das Haus gehört Ihnen, der Boden nicht
+  Quelle: ZGB §§ 287–289; bpb (Buck 2004)
+  Sicherheit: hoch
+Nr. 13 · Erst die Nachbarn, dann das Gericht
+  Quelle: ZGB §§ 115, 118, 119, 121
+  Sicherheit: hoch
+Nr. 12 · Ins eigene Haus nur mit Zuweisung
+  Quelle: ZGB § 122 Abs. 1
+  Sicherheit: hoch
+Nr. 11 · Die Ausbauwohnung
+  Quelle: Wikipedia Wohnungsbauprogramm (DDR); Wikipedia Wohnungsbesetzungen
+  Sicherheit: mittel
+Nr. 10 · Ein Hochhaus in 110 Tagen
+  Quelle: Wikipedia Berlin-Marzahn (nach Trost 1987)
+  Sicherheit: mittel
+Nr. 9 · Die Platte war der Traum
+  Quelle: MDR Lexikon; Wikipedia Plattenbau, Wohnungsbesetzungen
+  Sicherheit: hoch
+Nr. 8 · Wohnung nie zurückgeben
+  Quelle: Knabe 2023; Wikipedia Wohnungsbesetzungen (nach Grashoff)
+  Sicherheit: mittel-hoch
+Nr. 7 · Eine Stadt ohne Straßennamen
+  Quelle: MDR Lexikon; Wikipedia Halle-Neustadt
+  Sicherheit: hoch
+Nr. 6 · Ist Leipzig noch zu retten?
+  Quelle: Wikipedia (nach MDR); MDR Lexikon
+  Sicherheit: hoch
+Nr. 5 · Gesperrt und trotzdem bewohnt
+  Quelle: Wikipedia Wohnungsbesetzungen (nach Grashoff); Knabe 2023
+  Sicherheit: mittel-hoch
+Nr. 4 · Die Wohnung gehörte der Stasi
+  Quelle: Knabe 2023; Wikipedia Kommunale Wohnungsverwaltung
+  Sicherheit: mittel-hoch
+Nr. 3 · Raus nur mit neuer Wohnung
+  Quelle: ZGB §§ 120, 123 Abs. 3; bpb 2021
+  Sicherheit: hoch
+Nr. 2 · Schwarzwohnen
+  Quelle: Wikipedia Wohnungsbesetzungen in der DDR (nach Udo Grashoff); Verordnung über die Lenkung des Wohnraums 14.9.1967 (GBl. II Nr. 105 S. 733)
+  Sicherheit: hoch
+Nr. 1 · Die spätere Kanzlerin bricht das Schloss auf
+  Quelle: Focus Online 2.9.2013 (Zitat aus „Spiesser“); Wikipedia Wohnungsbesetzungen; Knabe 2023
+  Sicherheit: hoch
+
+Offene Zweifel (ehrlich benannt):
+- Nr. 27 „gesetzlich untersagt“ nur bei MDR, keine Norm gefunden: im Skript nicht als Verbot formuliert.
+- Nr. 19/18 Prozentwerte aus Knabe (Bezugsjahr „zuletzt“, um 1989/90), keine Primärstatistik gelesen.
+- Nr. 10 „110 Tage“ nur Wikipedia, Quelle Trost 1987 nicht eingesehen.
+
+Fundstellen:
+Zivilgesetzbuch der DDR 1975: https://www.verfassungen.de/ddr/zivilgesetzbuch75.htm
+Verordnung über die Lenkung des Wohnraums vom 14.9.1967, GBl. II Nr. 105 S. 733 (zitiert nach Grashoff / Wikipedia)
+https://www.bpb.de/themen/deutsche-einheit/lange-wege-der-deutschen-einheit/47280/wohnen/
+https://www.focus.de/politik/deutschland/bundestagswahl-2013/ich-habe-das-schloss-aufgebrochen-angela-merkel-outet-sich-als-hausbesetzerin_id_3145878.html
+https://hubertus-knabe.de/wenn-der-staat-ueber-die-eigene-wohnung-bestimmt/
+https://www.mdr.de/geschichte/ddr/wirtschaft/lexikon-wohnungsbau-plattenbau-neubaugebiete-100.html
+https://www.mdr.de/geschichte/ddr/alltag/familie/wohnen-plattenbau-102.html
+https://de.wikipedia.org/wiki/Arbeiterwohnungsbaugenossenschaft
+https://de.wikipedia.org/wiki/Badeofen
+https://de.wikipedia.org/wiki/Berlin-Marzahn
+https://de.wikipedia.org/wiki/Fernw%C3%A4rme
+https://de.wikipedia.org/wiki/Gasversorgung_Sachsen_Ost
+https://de.wikipedia.org/wiki/Geschichte_der_deutschen_Gasversorgung
+https://de.wikipedia.org/wiki/Halle-Neustadt
+https://de.wikipedia.org/wiki/Hausgemeinschaft
+https://de.wikipedia.org/wiki/Ist_Leipzig_noch_zu_retten%3F
+https://de.wikipedia.org/wiki/Kommunale_Wohnungsverwaltung
+https://de.wikipedia.org/wiki/Plattenbau
+https://de.wikipedia.org/wiki/Sch%C3%B6ner_unsere_St%C3%A4dte_und_Gemeinden
+https://de.wikipedia.org/wiki/Stadtgas
+https://de.wikipedia.org/wiki/WBS_70
+https://de.wikipedia.org/wiki/Wohnungsbauprogramm_%28DDR%29
+https://de.wikipedia.org/wiki/Wohnungsbesetzungen_in_der_DDR
