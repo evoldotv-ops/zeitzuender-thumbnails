@@ -184,3 +184,8 @@ Zahlenkarten: eigene Grafik, Werte und Quellen siehe F83_Quellen.txt.
 Musik: Freesound, CC0: 771838 „Warm Hug“ (mellotrix9898), 859607 „Sleepy Upright Piano Seamless Loop“ (blankie.rest), 553125 „Piano Jam Mei 18“ (Sluri6).
 Einblendungs-Geräusche: Freesound, CC0.
 Erzählstimme: synthetisch (Fish Audio).
+
+Nachgestellte Fernsehszenen (Gerät und Wohnzimmer aus Code gebaut, keine echte DDR-Sendung):
+02:08 Tafel „Aufruf zum Subbotnik“: eigene Gestaltung, nachgestellt.
+06:48 Tafel „SERO-Annahmestelle“ mit Preisen laut Preisliste Mitte der 80er: eigene Gestaltung, nachgestellt.
+08:50 Foto „PAL-Testsendung des DDR-Fernsehens, 1980“: Olga Bandelowa, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:PAL-Testsendung_des_DDR-Fernsehens,_1980.jpg
