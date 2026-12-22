@@ -181,3 +181,8 @@ Zahlenkarten: eigene Grafik, Werte und Quellen siehe F84_Quellen.txt.
 Musik: Freesound, CC0: 795418 „Quiet Night“ (ZhuFengQue), 583485 „Slow Time Keys Piano Music Cinematic“ (szegvari), 653487 „Something Pure“ (Seth_Makes_Sounds).
 Einblendungs-Geräusche: Freesound, CC0.
 Erzählstimme: synthetisch (Fish Audio).
+
+Nachgestellte Fernsehszenen (Gerät und Wohnzimmer aus Code gebaut, keine echte DDR-Sendung):
+08:54 Testbild-Nachbildung DFF (QI T101): H.-G. Kugland, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DFF-TB101.jpg
+12:13 Foto Berlin, Alexanderplatz, 26.08.1978, Sendung zum Raumflug von Sigmund Jähn: Bundesarchiv, Bild 183-T0826-0025, Horst Sturm, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-T0826-0025,_Berlin,_Alexanderplatz,_Sendung_zum_Raumflug_von_J%C3%A4hn.jpg
+16:54 Tafel „Bürgerbefragung 1990“ mit den Zahlen der Befragung vom April 1990: eigene Gestaltung, nachgestellt.
