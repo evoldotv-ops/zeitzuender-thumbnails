@@ -1,0 +1,103 @@
+Zeitzünder F85 · Ein Haus in der DDR der 80er: 30 Türen, und hinter einer traf sich die Stasi
+Quellen je Tür, Umrechnung und Sicherheit der Angabe. Stand 22.12.2026. SJ = Statistisches Jahrbuch der DDR.
+Haus, Bewohner und Gespräche sind erfunden. Die Zahlen nicht.
+
+Umrechnung
+  Alle Landeswerte geteilt durch 35.000. Wohnungen 1988: 7.001.964 (Stat. Jahrbuch der DDR 1990, S. 200). Mittlere Bevölkerung 1988: 16.666.340 (S. 403). Ergibt 200 Wohnungen und 476 Bewohner.
+  Sicherheit: hoch
+Tür 1
+  Dreischichtarbeit: 25,9 % der Produktionsarbeiter in der Industrie (SJ 1990 S. 181).
+  Sicherheit: hoch
+Tür 2
+  Anteil Ofenheizung: keine belastbare Gesamtzahl gefunden, im Film so gesagt.
+  Sicherheit: offen benannt
+Tür 3
+  Wohnungen mit Bad oder Dusche 1971: 39 %, 1988: 79 %. Innentoilette 1988: 72 % (SJ 1990 S. 202). Ergibt 42 ohne Bad, 56 ohne eigene Toilette in der Wohnung, 1971: 122 ohne Bad.
+  Sicherheit: hoch
+Tür 4
+  Hausbuch, Eintrag von Besuch über drei Tage: DDR Museum, „Das Hausbuch“; Meldeordnung vom 15.7.1965 mit Änderung vom 29.5.1981. Für Besuch aus dem Westen galten strengere Fristen, im Film nicht behandelt.
+  Sicherheit: hoch
+Tür 5
+  Rund 440.000 leere Wohnungen, rund 770.000 Wohnungssuchende: Buck 2004, zitiert in bpb, „Wohnen“ (Lange Wege der Deutschen Einheit). Ergibt 12 und 22.
+  Sicherheit: mittel (gerundete Werte)
+Tür 6
+  Kinder unter 15 Jahren Ende 1989: 3.202.142 (SJ 1990 S. 389), ergibt 91. Krippenplätze 799 je 1.000 (S. 62).
+  Sicherheit: hoch
+Tür 7
+  Berufstätige 1988: 8.594.400, davon Frauen 4.200.300 (SJ 1990 S. 125/129, ohne bewaffnete Organe und Parteien). Durchschnittliches Bruttoeinkommen vollbeschäftigter Arbeiter und Angestellter 1988: 1.269 M (S. 52).
+  Sicherheit: hoch
+Tür 8
+  Altersrenten Dezember 1988: 1.832.938 zu durchschnittlich 380,94 M, dazu 327.693 weitere (SJ 1990 S. 384).
+  Sicherheit: hoch
+Tür 9
+  Telefone 1988: 16,4 je 100 Haushalte, 39.900 öffentliche Sprechstellen (SJ 1990 S. 265).
+  Sicherheit: hoch
+Tür 10
+  Arbeiter- und Angestelltenhaushalte 1989: Miete 50 M von 2.078 M Ausgaben, Getränke aus dem Einzelhandel 132 M (SJ 1990 S. 319).
+  Sicherheit: hoch
+Tür 11
+  Spareinlagen 1988: 151,59 Mrd. M (SJ 1990 S. 52), ergibt 4,33 Mio. M je Haus. Pkw 52,0 je 100 Haushalte (S. 325).
+  Sicherheit: hoch
+Tür 12
+  Rund 25 Millionen Westpakete und -päckchen im Jahr: bpb Deutschland Archiv, „Päckchen von drüben“.
+  Sicherheit: mittel (Schätzwert)
+Tür 13
+  Schwarzwohnen, Mietzahlung und spätere Legalisierung: Udo Grashoff, bpb Deutschland Archiv.
+  Sicherheit: hoch (Häufigkeit nicht beziffert)
+Tür 15
+  Rund 90.600 Vertragsarbeiter 1989, davon rund 59.000 aus Vietnam: bpb. Wohnraum je Person: Quellen nennen 5 oder 6 m² (Heinrich-Böll-Stiftung 2020: 6 m²).
+  Sicherheit: hoch / Fläche mittel
+Tür 16
+  Kaffee 1988: 3,7 kg je Einwohner (SJ 1990 S. 323), ergibt rund 4,8 kg am Tag.
+  Sicherheit: hoch
+Tür 17
+  Fernsehgeräte 1988: 95,7, Farbgeräte 51,8 je 100 Haushalte, 1975: 2,5 (SJ 1990 S. 325).
+  Sicherheit: hoch
+Tür 18
+  Verband der Kleingärtner: 1.319.522 Mitglieder (SJ 1989 S. 414), ergibt 38.
+  Sicherheit: hoch
+Tür 19
+  Zeitbudget Arbeiter und Angestellte 1985: Hausarbeit Männer 1:33, Frauen 3:38, Arbeit 6:09 und 4:56 Stunden (SJ 1990 S. 325).
+  Sicherheit: hoch
+Tür 20
+  Evangelische 5.104.000, Katholiken 1.090.300 (SJ 1990 S. 451), ergibt 177.
+  Sicherheit: mittel (Angaben der Kirchen)
+Tür 21
+  SED: 2.327.948 Mitglieder und Kandidaten (Neuer Weg 1988, S. 710), ergibt 67. Zeit für gesellschaftliche Arbeit 0:11, Garten und Tiere 0:39 (SJ 1990 S. 325).
+  Sicherheit: hoch
+Tür 22
+  Radio und Fernsehen 1:38 Stunden täglich (SJ 1990 S. 325), Bier 143,0 Liter je Einwohner 1988 (S. 323), ergibt rund 373 Halbliterflaschen am Tag.
+  Sicherheit: hoch
+Tür 24
+  Ausreiseanträge Ende 1988: 110.000 bis 113.500 (bpb, Fluchtbewegung; Stasi-Unterlagen).
+  Sicherheit: hoch
+Tür 25
+  Hauptamtliche Mitarbeiter des MfS 1989: 91.015 (Gieseke); inoffizielle Mitarbeiter: rund 174.000 einschließlich IMK (Müller-Enbergs).
+  Sicherheit: hoch / mittel
+Tür 26
+  Rund 33.000 konspirative Wohnungen und Objekte 1989: Schätzung von Helmut Müller-Enbergs. Erfurt: 481 in den 1980er-Jahren, mehr als die Hälfte privat (Best/Heinrich/Mestrup 2006).
+  Sicherheit: mittel (Schätzung, im Film so gesagt)
+Tür 27
+  Bewohnerin erfunden, zusammengesetzt aus Tür 28 und dem Blumentopf-Signal (Gespräch mit einem früheren Offizier, ebenda).
+  Sicherheit: im Film gesagt
+Tür 28
+  Akte zur konspirativen Wohnung „Hannelore König“, Erfurt 1984 bis 1989: Best/Heinrich/Mestrup (Hg.), Geheime Trefforte des MfS in Erfurt, 2006, S. 73–76. Zahlungen insgesamt 1.471,70 M. Der Name ist der Deckname der Wohnung, nicht der Name der Frau.
+  Sicherheit: hoch
+Tür 29
+  Abwanderung 1989 in die Bundesrepublik: 255.756 registriert (SJ 1990 S. 398). Letzte Werbung in Erfurt am 15.11.1989 (Best u. a.). Erwerbstätige 9,747 Mio. (1989), 6,208 Mio. (1993): FES. Geborene 1994: 78.698 (Destatis). Leerstand GdW-Unternehmen Ost Ende 2000: 14,4 %. Abriss bis 2018: rund 334.000 Wohnungen (bpb, Stadtumbau Ost).
+  Sicherheit: hoch
+
+Fundstellen im Netz
+https://www.gvoon.de/ (Statistisches Jahrbuch der DDR 1989 und 1990, Neuer Weg 1988, Seitenscans)
+https://gesellschaft-zeitgeschichte.de/fileadmin/projekte/gfz/Stasi-in-erfurt/Text-Geheime-Trefforte.pdf
+https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/EV_Mueller-Enbergs_IM_Teil-3_Statistikdatei.pdf
+https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/MfS-HB_02_Gieseke_Hauptamtliche_barrierearm.pdf
+https://www.bpb.de/themen/deutsche-einheit/lange-wege-der-deutschen-einheit/47280/wohnen/
+https://www.bpb.de/themen/deutschlandarchiv/222535/schwarzwohnen/
+https://www.bpb.de/themen/deutschlandarchiv/244718/paeckchen-von-drueben/
+https://www.bpb.de/themen/deutschlandarchiv/286642/stadtumbau-ost-loesung-einerwohnungsfrage/
+https://www.bpb.de/themen/deutsche-teilung/ddr-kompakt/521594/fluchtbewegung/
+https://www.ddr-museum.de/de/blog/archive/das-hausbuch
+https://www.boell.de/de/2020/04/24/vietnamesische-vertragsarbeiterinnen-deutschland
+https://library.fes.de/fulltext/fo-wirtschaft/00305002.htm
+https://www.gdw.de/uploads/pdf/stellungnahmen/GdW_Position_Bund-Laender-Bericht_Stadtumbau_Ost_2012.pdf
