@@ -1,5 +1,5 @@
 BILDNACHWEIS Zeitzünder F86 „30 Dinge, die in DDR-Kneipen der 80er passierten – heute undenkbar“
-159 Fotos, 14 historische Filmausschnitte, 2 heutige Aufnahmen eines DDR-Glases, 81 Symbolclips, 35 KI-Illustrationen. Farbe, Ausschnitt und Größe wurden angepasst.
+191 Fotos, 18 historische Filmausschnitte, 2 heutige Aufnahmen eines DDR-Glases, 48 Symbolclips, 35 KI-Illustrationen. Farbe, Ausschnitt und Größe wurden angepasst.
 
 FOTOS (Wikimedia Commons, u. a. Bundesarchiv) · Datei · Urheber · Lizenz · Lizenztext · Seite
 File:Bundesarchiv Bild 183-1987-0605-027, Berlin, Husemannstraße, Gemüseladen.jpg · Gabriele Senft · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0605-027,_Berlin,_Husemannstra%C3%9Fe,_Gem%C3%BCseladen.jpg
@@ -161,6 +161,38 @@ File:Bundesarchiv Bild 183-1983-0822-009, Suhl, Schwimmbad der Gaststätte "Waff
 File:Bundesarchiv Bild 183-1988-0809-031, Berlin, Nikolaiviertel, Gaststätte Spreebuffet".jpg · Zimmermann, Peter · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0809-031,_Berlin,_Nikolaiviertel,_Gastst%C3%A4tte_Spreebuffet%22.jpg
 File:Bundesarchiv Bild 183-1985-1001-309, Berlin, Gaststätte "Zur letzten Instanz".jpg · Peter Heinz Junge · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1001-309,_Berlin,_Gastst%C3%A4tte_%22Zur_letzten_Instanz%22.jpg
 File:Bundesarchiv Bild 183-1983-0108-007, Berlin, Karl-Liebknecht-Straße, Nacht.jpg · Zimmermann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-0108-007,_Berlin,_Karl-Liebknecht-Stra%C3%9Fe,_Nacht.jpg
+File:Bundesarchiv Bild 183-1985-1122-015, Leipzig, Deutsche Bücherei, Lesesaal.jpg · Waltraud Grubitzsch · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1122-015,_Leipzig,_Deutsche_B%C3%BCcherei,_Lesesaal.jpg
+File:DDR Museum - typewriter "Erica".JPG · Pudelek (Marcin Szala) · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · https://commons.wikimedia.org/wiki/File:DDR_Museum_-_typewriter_%22Erica%22.JPG
+File:Eckersdorf (Freital) 008.JPG · Loracco · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · https://commons.wikimedia.org/wiki/File:Eckersdorf_(Freital)_008.JPG
+File:Carte des vins dans un restaurant allemand.jpg · LumpiLou · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · https://commons.wikimedia.org/wiki/File:Carte_des_vins_dans_un_restaurant_allemand.jpg
+File:Imprinted stamps GDR 1985.jpg · Jan Pešula · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en · https://commons.wikimedia.org/wiki/File:Imprinted_stamps_GDR_1985.jpg
+File:Bundesarchiv Bild 183-1989-0629-025, VEB Robotron Elektronik Dresden, Schreibmaschine "Erika".jpg · Matthias Hiekel · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0629-025,_VEB_Robotron_Elektronik_Dresden,_Schreibmaschine_%22Erika%22.jpg
+File:Dienstkleidung Zoll Baustelle.jpg · GZD · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:Dienstkleidung_Zoll_Baustelle.jpg
+File:Getränkemarkt - panoramio (2).jpg · hh oldman · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0 · https://commons.wikimedia.org/wiki/File:Getr%C3%A4nkemarkt_-_panoramio_(2).jpg
+File:Café, copa y puro. Como Dios manda - Flickr - kum111.jpg · kum111 · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · https://commons.wikimedia.org/wiki/File:Caf%C3%A9,_copa_y_puro._Como_Dios_manda_-_Flickr_-_kum111.jpg
+File:Cigar i.jpg · 1987sha · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:Cigar_i.jpg
+File:Flickr - cyclonebill - Kaffe og cognac (1).jpg · cyclonebill · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Kaffe_og_cognac_(1).jpg
+File:Bundesarchiv Bild 183-1986-0303-009, Friemar, Blick in die LPG-Küche.jpg · Hirndorf, Heinz · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0303-009,_Friemar,_Blick_in_die_LPG-K%C3%BCche.jpg
+File:Bundesarchiv Bild 183-1990-0321-031, Interhotel "Stadt Berlin", Auszubildende.jpg · Bernd Settnik · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0321-031,_Interhotel_%22Stadt_Berlin%22,_Auszubildende.jpg
+File:Ziehenschule 15 (Cafeteria).jpg · Gerbil · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/ · https://commons.wikimedia.org/wiki/File:Ziehenschule_15_(Cafeteria).jpg
+File:Bundesarchiv Bild 183-P1124-0029, Dillstädt, Schüler beim Essen.jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-P1124-0029,_Dillst%C3%A4dt,_Sch%C3%BCler_beim_Essen.jpg
+File:Guest book (5798990077).jpg · Matt @ PEK from Taipei, Taiwan · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · https://commons.wikimedia.org/wiki/File:Guest_book_(5798990077).jpg
+File:160326 Skat Ausgabe 01.jpg · Achim Raschka · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:160326_Skat_Ausgabe_01.jpg
+File:2017-07-31 Dresden Gruna Pfefferminze Skatclub Grand ouverts.jpg · Frze · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:2017-07-31_Dresden_Gruna_Pfefferminze_Skatclub_Grand_ouverts.jpg
+File:2023061104 Leipziger Strasse 232 Eckansicht links 2023.jpg · VSchagow · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:2023061104_Leipziger_Strasse_232_Eckansicht_links_2023.jpg
+File:Bundesarchiv Bild 183-1988-0610-010, Berlin, Gaststätte "Zur letzten Instanz".jpg · Uhlemann, Thomas · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0610-010,_Berlin,_Gastst%C3%A4tte_%22Zur_letzten_Instanz%22.jpg
+File:Restaurant in Halle (Saale) 2026.jpg · Smiley.toerist · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:Restaurant_in_Halle_(Saale)_2026.jpg
+File:Altenburg Skatbrunnen 03.jpg · Photo: Andreas Praefcke · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · https://commons.wikimedia.org/wiki/File:Altenburg_Skatbrunnen_03.jpg
+File:DDR Museum Zeitreise Radebeul Film.jpg · Stefan Kühn · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · https://commons.wikimedia.org/wiki/File:DDR_Museum_Zeitreise_Radebeul_Film.jpg
+File:Bench-people-smartphone-sun (24242805061).jpg · www.Pixel.la Free Stock Photos · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en · https://commons.wikimedia.org/wiki/File:Bench-people-smartphone-sun_(24242805061).jpg
+File:Konsum-Gaststätte Ruhlsdorf (Marienwerder) 2022 NNE.jpg · Hans G. Oberlack · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · https://commons.wikimedia.org/wiki/File:Konsum-Gastst%C3%A4tte_Ruhlsdorf_(Marienwerder)_2022_NNE.jpg
+File:HO Gaststätte Weißes Roß, Ohrdruf.jpg · Giorno2 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:HO_Gastst%C3%A4tte_Wei%C3%9Fes_Ro%C3%9F,_Ohrdruf.jpg
+File:Card Payment (176811287).jpeg · Mañico · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en · https://commons.wikimedia.org/wiki/File:Card_Payment_(176811287).jpeg
+File:Bundesarchiv Bild 183-1984-1003-010, Suhl, Blick in ein japanisches Restaurant.jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1003-010,_Suhl,_Blick_in_ein_japanisches_Restaurant.jpg
+File:Falschen O (258318859).jpeg · Simon Samtleben · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0 · https://commons.wikimedia.org/wiki/File:Falschen_O_(258318859).jpeg
+File:Biergarten Saloppe.jpg · Derbrauni · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · https://commons.wikimedia.org/wiki/File:Biergarten_Saloppe.jpg
+File:Biergarten Obervogelgesang.jpg · Derbrauni · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · https://commons.wikimedia.org/wiki/File:Biergarten_Obervogelgesang.jpg
+File:MFS Lichtenberg Abhörgeräte.JPG · Fridolin freudenfett · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:MFS_Lichtenberg_Abh%C3%B6rger%C3%A4te.JPG
 
 HISTORISCHE FILMAUSSCHNITTE (Ort und Jahr stehen im Bild)
 Waltersdorfer Chaussee, 11. November 1989, Quellzeit 0:14–0:21 · Horst Oehme · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://commons.wikimedia.org/wiki/File:Am_Grenz%C3%BCbergang_Waltersdorfer_Chaussee_Rudower_Chausee.webm
@@ -177,31 +209,28 @@ Grenzübergang Lübeck-Schlutup/Selmsdorf, November 1989, Quellzeit 0:43–0:49 
 Waltersdorfer Chaussee, 11. November 1989, Quellzeit 5:15–5:22 · Horst Oehme · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://commons.wikimedia.org/wiki/File:Am_Grenz%C3%BCbergang_Waltersdorfer_Chaussee_Rudower_Chausee.webm
 Waltersdorfer Chaussee, 11. November 1989, Quellzeit 4:17–4:24 · Horst Oehme · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://commons.wikimedia.org/wiki/File:Am_Grenz%C3%BCbergang_Waltersdorfer_Chaussee_Rudower_Chausee.webm
 Waltersdorfer Chaussee, 11. November 1989, Quellzeit 6:08–6:15 · Horst Oehme · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · https://commons.wikimedia.org/wiki/File:Am_Grenz%C3%BCbergang_Waltersdorfer_Chaussee_Rudower_Chausee.webm
+Eisenach, 1994, Quellzeit 78:51–78:54 · Key B. Hacker, Manfred L. Schuermann (BrainWARe), EX-DDR Nachlese · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
+Mühlhausen, 1994, Quellzeit 63:55–64:01 · Key B. Hacker, Manfred L. Schuermann (BrainWARe), EX-DDR Nachlese · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
+Bad Salzungen, 1994, Quellzeit 81:20–81:26 · Key B. Hacker, Manfred L. Schuermann (BrainWARe), EX-DDR Nachlese · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
+Heiligenstadt, 1994, Quellzeit 51:50–51:56 · Key B. Hacker, Manfred L. Schuermann (BrainWARe), EX-DDR Nachlese · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
 
 HEUTIGE AUFNAHMEN EINES DDR-GEGENSTANDS
 Superfest-Glas aus DDR-Fertigung, heutige Aufnahme (2015) · DDR-Design.info · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/ · https://commons.wikimedia.org/wiki/File:HM6kBrXTeNM-Superfeste_Gl%C3%A4ser,_DDR-Design.webm
 Superfest-Glas aus DDR-Fertigung, heutige Aufnahme (2015) · DDR-Design.info · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/ · https://commons.wikimedia.org/wiki/File:HM6kBrXTeNM-Superfeste_Gl%C3%A4ser,_DDR-Design.webm
 
 SYMBOLCLIPS, heutige Aufnahmen ohne Zeitbezug
-Mixkit Nr. 21333 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/21333/
-Mixkit Nr. 22855 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/22855/
 Mixkit Nr. 4293 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4293/
-Mixkit Nr. 35896 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/35896/
 Mixkit Nr. 321 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/321/
 Mixkit Nr. 4043 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4043/
 Mixkit Nr. 219 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/219/
-Mixkit Nr. 29050 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/29050/
 Mixkit Nr. 8711 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8711/
 Mixkit Nr. 43867 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/43867/
-Mixkit Nr. 24839 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/24839/
 Mixkit Nr. 43984 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/43984/
 Mixkit Nr. 4858 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4858/
 Mixkit Nr. 4385 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4385/
 Mixkit Nr. 50724 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/50724/
 Mixkit Nr. 22745 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/22745/
 Mixkit Nr. 42775 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/42775/
-Mixkit Nr. 12932 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/12932/
-Mixkit Nr. 13070 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/13070/
 Mixkit Nr. 8697 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8697/
 Mixkit Nr. 8703 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8703/
 Mixkit Nr. 8699 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8699/
@@ -211,58 +240,32 @@ Mixkit Nr. 39855 · Mixkit Stock Video Free License · https://mixkit.co/free-st
 Mixkit Nr. 8708 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8708/
 Mixkit Nr. 5066 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/5066/
 Mixkit Nr. 4925 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4925/
-Mixkit Nr. 20810 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/20810/
-Mixkit Nr. 45923 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/45923/
-Mixkit Nr. 38492 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/38492/
 Mixkit Nr. 241 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/241/
-Mixkit Nr. 13258 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/13258/
 Mixkit Nr. 50503 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/50503/
-Mixkit Nr. 21818 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/21818/
 Mixkit Nr. 43968 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/43968/
 Mixkit Nr. 8692 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8692/
 Mixkit Nr. 3806 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/3806/
-Mixkit Nr. 12284 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/12284/
-Mixkit Nr. 8537 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8537/
 Mixkit Nr. 8696 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8696/
 Mixkit Nr. 43270 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/43270/
-Mixkit Nr. 39535 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/39535/
 Mixkit Nr. 4678 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4678/
 Mixkit Nr. 4195 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4195/
 Mixkit Nr. 43063 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/43063/
-Mixkit Nr. 14956 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/14956/
-Mixkit Nr. 35954 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/35954/
 Mixkit Nr. 8700 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8700/
-Mixkit Nr. 46768 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/46768/
 Mixkit Nr. 4907 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4907/
 Mixkit Nr. 43248 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/43248/
 Mixkit Nr. 4533 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4533/
-Mixkit Nr. 24406 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/24406/
 Mixkit Nr. 4956 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4956/
-Mixkit Nr. 17051 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/17051/
-Mixkit Nr. 45564 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/45564/
-Mixkit Nr. 47735 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/47735/
-Mixkit Nr. 22314 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/22314/
 Mixkit Nr. 5241 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/5241/
-Mixkit Nr. 49227 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/49227/
-Mixkit Nr. 28418 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/28418/
-Mixkit Nr. 24278 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/24278/
 Mixkit Nr. 3291 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/3291/
 Mixkit Nr. 44140 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/44140/
 Mixkit Nr. 3283 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/3283/
 Mixkit Nr. 3272 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/3272/
 Mixkit Nr. 42840 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/42840/
 Mixkit Nr. 4672 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4672/
-Mixkit Nr. 32466 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/32466/
 Mixkit Nr. 41241 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/41241/
 Mixkit Nr. 41258 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/41258/
-Mixkit Nr. 15875 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/15875/
 Mixkit Nr. 4173 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4173/
-Mixkit Nr. 8994 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8994/
-Mixkit Nr. 47555 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/47555/
 Mixkit Nr. 12170 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/12170/
-Mixkit Nr. 6013 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/6013/
-Mixkit Nr. 24152 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/24152/
-Mixkit Nr. 47232 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/47232/
 Mixkit Nr. 3831 · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/3831/
 
 KI-ILLUSTRATIONEN (keine historischen Aufnahmen, keine echten Personen)
