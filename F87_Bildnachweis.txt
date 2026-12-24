@@ -1,0 +1,405 @@
+ZEITZÜNDER F87: Bildnachweis nach Filmzeit
+Fotos wurden zugeschnitten, sonst unverändert. Lizenztexte: creativecommons.org/licenses/by-sa/3.0/de, /by-sa/4.0, /by/3.0, /publicdomain/zero/1.0
+Zahl der Einträge: KI 34, MODELL 53, FOTO 223, VIDEO 30, GRAFIK 36, STOCK 21, zusammen 397
+
+KI | 0:00–0:05 | KI-Illustration, nachgestellte Szene ohne echte Personen (hook_regal)
+MODELL | 0:05–0:10 | eigenes 3D-Modell aus Code (hook), Rekonstruktion
+MODELL | 0:10–0:14, 0:36–1:29 | eigenes 3D-Modell aus Code (fit), Rekonstruktion
+FOTO | 0:14–0:18 | Bundesarchiv Bild 183-1982-0325-001, Leipzig, Warenhaus "Konsument", Nacht.jpg | Bundesarchiv | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0325-001,_Leipzig,_Warenhaus_"Konsument",_Nacht.jpg
+VIDEO | 0:18–0:22 | Grenzgebiet Rasdorf, November 1989 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 7:31, zugeschnitten und aufgehellt
+KI | 0:22–0:28 | KI-Illustration, nachgestellte Szene ohne echte Personen (n30_spuele)
+FOTO | 0:28–0:33 | FIT Reinigungsmittel Großbehälter (Alter Fritz) 04.JPG | Alter Fritz | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:FIT_Reinigungsmittel_Großbehälter_(Alter_Fritz)_04.JPG
+VIDEO | 0:33–0:36 | Bei Rasdorf, November 1989 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 7:00, zugeschnitten und aufgehellt
+FOTO | 1:29–1:34 | Bundesarchiv Bild 183-1988-0908-304, Leipzig, Flughafen, Tower, Flugzeug.jpg | Friedrich Gahlbeck | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0908-304,_Leipzig,_Flughafen,_Tower,_Flugzeug.jpg
+FOTO | 1:34–1:37 | Bundesarchiv Bild 183-M0702-0024, Erfurt, Flughafen, Tower, Flugzeug.jpg | Jürgen Ludwig | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-M0702-0024,_Erfurt,_Flughafen,_Tower,_Flugzeug.jpg
+FOTO | 1:37–1:41 | Bundesarchiv Bild 183-1988-0905-020, Leipzig, Flughafen, Tower.jpg | Friedrich Gahlbeck | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0905-020,_Leipzig,_Flughafen,_Tower.jpg
+FOTO | 1:41–1:45 | FRANKFURT JUNE 1990 INTERFLUG AIRBUS A310 DDR-ABB (43931466315).jpg | simon butler from halesowen, uk | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:FRANKFURT_JUNE_1990_INTERFLUG_AIRBUS_A310_DDR-ABB_(43931466315).jpg
+KI | 1:45–1:50 | KI-Illustration, nachgestellte Szene ohne echte Personen (n29_kabine)
+GRAFIK | 1:50–1:56 | eigene Grafik (n29_gaeste), Zahlen siehe Quellen
+FOTO | 1:56–2:01 | FRANKFURT JUNE 1990 INTERFLUG AIRBUS A310 DDR-ABB (15877861797).jpg | simon butler from halesowen, uk | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:FRANKFURT_JUNE_1990_INTERFLUG_AIRBUS_A310_DDR-ABB_(15877861797).jpg
+FOTO | 2:01–2:06 | FRANKFURT 04 JUN 1990 INTERFLUG AIRBUS A310 DDR-ABB (8560201726).jpg | simon butler from halesowen, uk | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:FRANKFURT_04_JUN_1990_INTERFLUG_AIRBUS_A310_DDR-ABB_(8560201726).jpg
+MODELL | 2:06–2:12 | eigenes 3D-Modell aus Code (auf29), Rekonstruktion
+FOTO | 2:12–2:15 | VEB PLasticart Ilyushin IL-62 Classic.jpg | Steve Knight | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:VEB_PLasticart_Ilyushin_IL-62_Classic.jpg
+FOTO | 2:15–2:22 | Bundesarchiv Bild 183-T1119-005, Berlin-Schönefeld, Empfang von Dean Reed.jpg | Rainer Mittelstädt | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-T1119-005,_Berlin-Schönefeld,_Empfang_von_Dean_Reed.jpg
+FOTO | 2:22–2:25 | FRANKFURT JUNE 1990 INTERFLUG AIRBUS A310 DDR-ABB (43931463075).jpg | simon butler from halesowen, uk | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:FRANKFURT_JUNE_1990_INTERFLUG_AIRBUS_A310_DDR-ABB_(43931463075).jpg
+FOTO | 2:25–2:32 | Besucherterrasse Flughafen Wien.jpg | Max Hrusa | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Besucherterrasse_Flughafen_Wien.jpg
+KI | 2:32–2:38 | KI-Illustration, nachgestellte Szene ohne echte Personen (n28_kueche)
+FOTO | 2:38–2:43 | 2014 Waschmaschine Foron WA-K.jpg | Derbrauni | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2014_Waschmaschine_Foron_WA-K.jpg
+FOTO | 2:43–2:49 | DDR Museum Zeitreise Radebeul Küche.jpg | Stefan Kühn | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:DDR_Museum_Zeitreise_Radebeul_Küche.jpg
+GRAFIK | 2:49–2:55 | eigene Grafik (n28_geraete), Zahlen siehe Quellen
+FOTO | 2:55–3:01 | Bundesarchiv Bild 183-1986-0513-002, VEB DKK Scharfenstein, Kühlschrankproduktion.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0513-002,_VEB_DKK_Scharfenstein,_Kühlschrankproduktion.jpg
+FOTO | 3:01–3:05 | Foron-Kuehlschrank Pentan-System 2022.jpg | VSchagow | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Foron-Kuehlschrank_Pentan-System_2022.jpg
+FOTO | 3:05–3:11 | Bundesarchiv Bild 183-1988-0325-010, VEB Kühlautomat Berlin, Kühlschrankproduktion.jpg | Peer Grimm | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0325-010,_VEB_Kühlautomat_Berlin,_Kühlschrankproduktion.jpg
+FOTO | 3:11–3:15 | Bundesarchiv Bild 183-1988-0325-009, VEB Kühlautomat Berlin, Kühlschrankproduktion.jpg | Peer Grimm | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0325-009,_VEB_Kühlautomat_Berlin,_Kühlschrankproduktion.jpg
+FOTO | 3:15–3:18 | Bundesarchiv Bild 183-N0401-021, Niederschmiedeberg, Kühlschrankproduktion.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0401-021,_Niederschmiedeberg,_Kühlschrankproduktion.jpg
+FOTO | 3:18–3:25 | 26856-Scharfenstein-1936-DKW-Werk-Brück & Sohn Kunstverlag.jpg | Brück &amp; Sohn Kunstverlag Meißen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:26856-Scharfenstein-1936-DKW-Werk-Brück_&_Sohn_Kunstverlag.jpg
+MODELL | 3:25–3:29 | eigenes 3D-Modell aus Code (auf28), Rekonstruktion
+FOTO | 3:29–3:36 | Rueckseite Foron-Kuehlschrank Pentan-Kuehlung 2022.jpg | VSchagow | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rueckseite_Foron-Kuehlschrank_Pentan-Kuehlung_2022.jpg
+FOTO | 3:36–3:40 | Bundesarchiv Bild 183-1984-0613-303, Pruchten bei Barth, Ferienlager für junge Dialysepatienten.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-0613-303,_Pruchten_bei_Barth,_Ferienlager_für_junge_Dialysepatienten.jpg
+FOTO | 3:40–3:45 | Bundesarchiv Bild 183-1982-0515-016, Berlin-Pankow, Freibad, Liegewiese.jpg | Klaus Franke | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0515-016,_Berlin-Pankow,_Freibad,_Liegewiese.jpg
+GRAFIK | 3:45–3:51 | eigene Grafik (n27_betriebe), Zahlen siehe Quellen
+FOTO | 3:51–3:55 | Label Cola Meiningen.jpg | Unknown authorUnknown author | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Label_Cola_Meiningen.jpg
+FOTO | 3:55–3:59 | Bundesarchiv Bild 183-1989-0708-008, Warnemünde, Hochbetrieb am Strand.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0708-008,_Warnemünde,_Hochbetrieb_am_Strand.jpg
+VIDEO | 3:59–4:05 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 50:38, zugeschnitten und aufgehellt
+FOTO | 4:05–4:08 | VitaCola.JPG | Illustratedjc | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:VitaCola.JPG
+FOTO | 4:08–4:13 | SM Aue (Schmalkalden) 02.jpg | Metilsteiner | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:SM_Aue_(Schmalkalden)_02.jpg
+GRAFIK | 4:13–4:19 | eigene Grafik (n27_liter), Zahlen siehe Quellen
+FOTO | 4:19–4:25 | Schmalkalden 4.jpg | Aschroet | CC0 | https://commons.wikimedia.org/wiki/File:Schmalkalden_4.jpg
+MODELL | 4:25–4:30 | eigenes 3D-Modell aus Code (auf27), Rekonstruktion
+GRAFIK | 4:30–4:44 | eigene Grafik (abo_a), Zahlen siehe Quellen
+KI | 4:44–4:50 | KI-Illustration, nachgestellte Szene ohne echte Personen (n26_backen)
+MODELL | 4:50–4:54 | eigenes 3D-Modell aus Code (wr26), Rekonstruktion
+FOTO | 4:54–5:00 | Bundesarchiv Bild 183-92200-0001, Berlin, Jugendweihe, Vorbereitungen.jpg | Eva Brueggmann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-92200-0001,_Berlin,_Jugendweihe,_Vorbereitungen.jpg
+FOTO | 5:00–5:05 | Bundesarchiv Bild 183-1984-1022-019, Leipzig, Stadtbezirksbäckerei Südost, Jugendobjekt.jpg | Waltraud Grubitzsch | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1022-019,_Leipzig,_Stadtbezirksbäckerei_Südost,_Jugendobjekt.jpg
+GRAFIK | 5:05–5:14 | eigene Grafik (n26_jahre), Zahlen siehe Quellen
+FOTO | 5:14–5:18 | Halle (Saale), Hansering -- 1980 -- 21.jpg | Dietmar Rabich | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Halle_(Saale),_Hansering_--_1980_--_21.jpg
+FOTO | 5:18–5:25 | 19860513520NR Halle (Saale) Gebiet Domplatz Ersatzneubau in Plattenbauweise.jpg | Jörg Blobelt | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:19860513520NR_Halle_(Saale)_Gebiet_Domplatz_Ersatzneubau_in_Plattenbauweise.jpg
+MODELL | 5:25–5:30 | eigenes 3D-Modell aus Code (auf26), Rekonstruktion
+FOTO | 5:30–5:34 | Bundesarchiv Bild 183-Z1112-019, Berlin, Centrum Warenhaus, Verkäuferin.jpg | Bernd Settnik | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z1112-019,_Berlin,_Centrum_Warenhaus,_Verkäuferin.jpg
+FOTO | 5:34–5:38 | Bundesarchiv Bild 183-1988-1216-013, Ilmenau, Einkaufszentrum.jpg | Helmut Schaar | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-1216-013,_Ilmenau,_Einkaufszentrum.jpg
+FOTO | 5:38–5:43 | Minol Tankstelle with former Hotel Thüringer Hof, Gotha DDR, Aug 1989 (2881313193).jpg | Felix O | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Minol_Tankstelle_with_former_Hotel_Thüringer_Hof,_Gotha_DDR,_Aug_1989_(2881313193).jpg
+FOTO | 5:43–5:48 | 2021-08-13 Calau - Mobile Welt des Ostens 135.jpg | Stefan Kühn | CC0 | https://commons.wikimedia.org/wiki/File:2021-08-13_Calau_-_Mobile_Welt_des_Ostens_135.jpg
+KI | 5:48–5:54 | KI-Illustration, nachgestellte Szene ohne echte Personen (n25_tanken)
+FOTO | 5:54–5:57 | Antique Minol pump.jpg | Thomas Quine | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Antique_Minol_pump.jpg
+FOTO | 5:57–6:01 | Minol Benzin.jpg | Thomas Quine | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Minol_Benzin.jpg
+GRAFIK | 6:01–6:08 | eigene Grafik (n25_prozent), Zahlen siehe Quellen
+FOTO | 6:08–6:12 | Bundesarchiv B 145 Bild-F088897-0037, Wittenberg, Ehemalige Tankstelle.jpg | Joachim F. Thurn | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F088897-0037,_Wittenberg,_Ehemalige_Tankstelle.jpg
+FOTO | 6:12–6:16 | MINOL zur Spitze.jpg | Gerd Danigel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MINOL_zur_Spitze.jpg
+VIDEO | 6:16–6:20 | Bei Rasdorf, November 1989 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 6:35, zugeschnitten und aufgehellt
+MODELL | 6:20–6:26 | eigenes 3D-Modell aus Code (wr25), Rekonstruktion
+STOCK | 6:26–6:33 | heutige Aufnahme | Pexels | Pexels-Lizenz | https://www.pexels.com/video/4581485/
+MODELL | 6:33–6:37 | eigenes 3D-Modell aus Code (auf25), Rekonstruktion
+KI | 6:37–6:42 | KI-Illustration, nachgestellte Szene ohne echte Personen (n24_dose)
+FOTO | 6:42–6:45 | Bundesarchiv Bild 183-1988-0706-418, Junge Familie beim Camping auf der Darß.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0706-418,_Junge_Familie_beim_Camping_auf_der_Darß.jpg
+FOTO | 6:45–6:48 | Bundesarchiv Bild 183-1990-0802-408, Camping in Prerow auf der Darß.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0802-408,_Camping_in_Prerow_auf_der_Darß.jpg
+FOTO | 6:48–6:53 | Bundesarchiv Bild 183-1987-0316-027, Warnemünde, Fischereihafen, Winter.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0316-027,_Warnemünde,_Fischereihafen,_Winter.jpg
+FOTO | 6:53–6:57 | Bundesarchiv Bild 183-1982-1211-002, Warnemünde, Fischerboote.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-1211-002,_Warnemünde,_Fischerboote.jpg
+FOTO | 6:57–7:00 | Bundesarchiv Bild 183-W0124-0010, Warnemünde, Alter Strom, Fischerboote.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0124-0010,_Warnemünde,_Alter_Strom,_Fischerboote.jpg
+FOTO | 7:00–7:04 | Bundesarchiv Bild 183-1985-0319-029, Warnemünde, Fischerboote, Winter.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0319-029,_Warnemünde,_Fischerboote,_Winter.jpg
+FOTO | 7:04–7:08 | RügenFisch Sassnitz 2019-10-29 F23.jpg | Gerd Fahrenhorst | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:RügenFisch_Sassnitz_2019-10-29_F23.jpg
+FOTO | 7:08–7:11 | Bundesarchiv Bild 183-1985-0822-416, Camping in Prerow auf dem Darß.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0822-416,_Camping_in_Prerow_auf_dem_Darß.jpg
+FOTO | 7:11–7:16 | Bundesarchiv Bild 183-1989-0828-025, Rügen, Binz, Hochbetrieb am Strand.jpg | Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0828-025,_Rügen,_Binz,_Hochbetrieb_am_Strand.jpg
+MODELL | 7:16–7:20 | eigenes 3D-Modell aus Code (auf24), Rekonstruktion
+FOTO | 7:20–7:25 | RügenFisch Sassnitz 2019-10-29 F26a.jpg | Gerd Fahrenhorst | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:RügenFisch_Sassnitz_2019-10-29_F26a.jpg
+MODELL | 7:25–7:32 | eigenes 3D-Modell aus Code (wr24), Rekonstruktion
+KI | 7:32–7:36 | KI-Illustration, nachgestellte Szene ohne echte Personen (n23_bockwurst)
+FOTO | 7:36–7:39 | Bautz'ner Senf in verschiedenen Geschmacksrichtungen.jpg | Kartenlaser | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bautz'ner_Senf_in_verschiedenen_Geschmacksrichtungen.jpg
+VIDEO | 7:39–7:42 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 50:44, zugeschnitten und aufgehellt
+FOTO | 7:42–7:46 | Bundesarchiv Bild 183-1987-9727-005, Berlin, Alexanderplatz, "Alexgrill".jpg | Hirndorf, Heinz | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-9727-005,_Berlin,_Alexanderplatz,_"Alexgrill".jpg
+FOTO | 7:46–7:50 | Bundesarchiv Bild 183-1987-0903-003, Bautzen, Rathaus, Brunnen.jpg | Matthias Hiekel | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0903-003,_Bautzen,_Rathaus,_Brunnen.jpg
+FOTO | 7:50–7:54 | Bundesarchiv Bild 183-1987-0310-029, Bautzen, Altstadt im Winter.jpg | Ulrich Haessler | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0310-029,_Bautzen,_Altstadt_im_Winter.jpg
+MODELL | 7:54–7:57 | eigenes 3D-Modell aus Code (wr23), Rekonstruktion
+FOTO | 7:57–8:02 | DEVELEY Feinkostfabrik GmbH in Bautzen.jpg | Fiver, der Hellseher | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:DEVELEY_Feinkostfabrik_GmbH_in_Bautzen.jpg
+GRAFIK | 8:02–8:07 | eigene Grafik (n23_becher), Zahlen siehe Quellen
+FOTO | 8:07–8:10 | Bautz'ner Senf 01 ies.jpg | Frank Vincentz | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bautz'ner_Senf_01_ies.jpg
+FOTO | 8:10–8:16 | Görlitz - Brüderstraße5 01 ies.jpg | Frank Vincentz | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Görlitz_-_Brüderstraße5_01_ies.jpg
+MODELL | 8:16–8:20 | eigenes 3D-Modell aus Code (auf23), Rekonstruktion
+KI | 8:20–8:25 | KI-Illustration, nachgestellte Szene ohne echte Personen (n22_recorder)
+FOTO | 8:25–8:29 | Kombinat VEB Stern-Radio 017.JPG | Sebastian Wallroth | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Kombinat_VEB_Stern-Radio_017.JPG
+FOTO | 8:29–8:35 | Kombinat VEB Stern-Radio 055.JPG | Sebastian Wallroth | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Kombinat_VEB_Stern-Radio_055.JPG
+FOTO | 8:35–8:39 | Kombinat VEB Stern-Radio 052.JPG | Sebastian Wallroth | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Kombinat_VEB_Stern-Radio_052.JPG
+FOTO | 8:39–8:45 | Radebeul-DDR-Museum-RFT-Stern-RadioRekorder-R4100+R4000-I9356-pCOAn-12-08-2012-1311.jpg | Joachim Köhler | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Radebeul-DDR-Museum-RFT-Stern-RadioRekorder-R4100+R4000-I9356-pCOAn-12-08-2012-1311.jpg
+FOTO | 8:45–8:49 | Bundesarchiv Bild 183-1985-0111-020, VEB Sternradio Berlin, Jugendbrigade.jpg | Bernd Settnik | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0111-020,_VEB_Sternradio_Berlin,_Jugendbrigade.jpg
+FOTO | 8:49–8:54 | Bundesarchiv Bild 183-1987-0717-018, Berlin, Marzahn, Wohnblocks.jpg | Hubert Link | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0717-018,_Berlin,_Marzahn,_Wohnblocks.jpg
+FOTO | 8:54–8:58 | Bundesarchiv Bild 183-1987-1217-019, Berlin-Marzahn.jpg | Zimmermann, Peter | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-1217-019,_Berlin-Marzahn.jpg
+VIDEO | 8:58–9:01 | Grenzübergang Selmsdorf, November 1989 | Manfred Krellenberg: Grenzöffnung November 1989 - Selmsdorf (DDR) - Lübeck-Schlutup | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Grenzöffnung_November_1989_-_Selmsdorf_(DDR)_-_Lübeck-Schlutup.webm | Quelle ab 1:27, zugeschnitten und aufgehellt
+GRAFIK | 9:01–9:09 | eigene Grafik (n22_mitarbeiter), Zahlen siehe Quellen
+MODELL | 9:09–9:11 | eigenes 3D-Modell aus Code (auf22), Rekonstruktion
+KI | 9:11–9:16 | KI-Illustration, nachgestellte Szene ohne echte Personen (schluss_keller)
+FOTO | 9:16–9:20 | Bundesarchiv Bild 183-1987-0825-005, Leipzig, Mode zur Messe.jpg | Friedrich Gahlbeck | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0825-005,_Leipzig,_Mode_zur_Messe.jpg
+KI | 9:20–9:23 | KI-Illustration, nachgestellte Szene ohne echte Personen (n21_spiegel)
+FOTO | 9:23–9:27 | Bundesarchiv Bild 183-Z0129-006, PGH "Bekleidungshaus" in Falkensee, Schneidermeister.jpg | Rainer Weisflog | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z0129-006,_PGH_"Bekleidungshaus"_in_Falkensee,_Schneidermeister.jpg
+FOTO | 9:27–9:32 | Bundesarchiv Bild 183-1984-1018-012, Berlin, Modeausblick.jpg | Bernd Settnik | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1018-012,_Berlin,_Modeausblick.jpg
+FOTO | 9:32–9:35 | Bundesarchiv Bild 183-P1212-0006, VEB Jugendmode Roßwein, Zirkel "Junge Modegestalter.jpg | Waltraud Grubitzsch | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-P1212-0006,_VEB_Jugendmode_Roßwein,_Zirkel_"Junge_Modegestalter.jpg
+FOTO | 9:35–9:38 | Bundesarchiv Bild 183-1983-0210-014, VEB Jugendmode Roßwein, Hosenkollektion.jpg | Waltraud Grubitzsch | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-0210-014,_VEB_Jugendmode_Roßwein,_Hosenkollektion.jpg
+FOTO | 9:38–9:41 | Bundesarchiv Bild 183-1989-0904-005, Leipzig, Klostergasse, Modehaus "Topas".jpg | Friedrich Gahlbeck | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0904-005,_Leipzig,_Klostergasse,_Modehaus_"Topas".jpg
+GRAFIK | 9:41–9:46 | eigene Grafik (n21_laeden), Zahlen siehe Quellen
+VIDEO | 9:46–9:49 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 50:05, zugeschnitten und aufgehellt
+FOTO | 9:49–9:53 | Bundesarchiv Bild 183-1988-0702-006, Waren, Einkaufsstraße, Passanten.jpg | Benno Bartocha | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0702-006,_Waren,_Einkaufsstraße,_Passanten.jpg
+VIDEO | 9:53–9:56 | Bad Salzungen, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 84:00, zugeschnitten und aufgehellt
+FOTO | 9:56–10:00 | Bundesarchiv Bild 183-1982-0805-029, Berlin, Warenhaus, "Jugendmodezentrum".jpg | Zimmermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0805-029,_Berlin,_Warenhaus,_"Jugendmodezentrum".jpg
+MODELL | 10:00–10:07 | eigenes 3D-Modell aus Code (auf21), Rekonstruktion
+MODELL | 10:07–10:18 | eigenes 3D-Modell aus Code (bil1), Rekonstruktion
+VIDEO | 10:18–10:24 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 49:33, zugeschnitten und aufgehellt
+FOTO | 10:24–10:27 | Bundesarchiv Bild 183-1989-0316-012, Mühlrose, Sorbin beim Einkauf.jpg | Rainer Weisflog | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0316-012,_Mühlrose,_Sorbin_beim_Einkauf.jpg
+FOTO | 10:27–10:30 | Bundesarchiv Bild 183-1988-0212-025, Berlin, Blick in HO-Warenhaus "Marzahner Tor".jpg | Bernd Settnik | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0212-025,_Berlin,_Blick_in_HO-Warenhaus_"Marzahner_Tor".jpg
+STOCK | 10:30–10:33 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/40797/
+KI | 10:33–10:37 | KI-Illustration, nachgestellte Szene ohne echte Personen (n20_kugel)
+MODELL | 10:37–10:41 | eigenes 3D-Modell aus Code (wr20), Rekonstruktion
+FOTO | 10:41–10:45 | Bundesarchiv Bild 183-1985-0717-003, Halle, Neubauten.jpg | Thomas Lehmann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0717-003,_Halle,_Neubauten.jpg
+FOTO | 10:45–10:49 | Bundesarchiv Bild 183-1986-0109-302, Halle, Glaucha, Lange Straße, Neubauten.jpg | Thomas Lehmann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0109-302,_Halle,_Glaucha,_Lange_Straße,_Neubauten.jpg
+FOTO | 10:49–10:52 | Bundesarchiv Bild 183-N0418-0002, Leipzig, moderne Komplexannahmestelle.jpg | Waltraud Grubitzsch | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0418-0002,_Leipzig,_moderne_Komplexannahmestelle.jpg
+STOCK | 10:52–10:58 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/26597/
+FOTO | 10:58–11:03 | Bundesarchiv Bild 183-1984-0306-020, Berlin, VEB Elektroprojekt und Anlagenbau, Jugendbrigade.jpg | Zimmermann, Peter | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-0306-020,_Berlin,_VEB_Elektroprojekt_und_Anlagenbau,_Jugendbrigade.jpg
+STOCK | 11:03–11:08 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/41112/
+GRAFIK | 11:08–11:14 | eigene Grafik (n20_umsatz), Zahlen siehe Quellen
+FOTO | 11:14–11:21 | Bundesarchiv Bild 183-1987-0705-012, Berlin, 750-Jahr-Feier, historischer Markt, Haushaltswaren.jpg | Klaus Oberst | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0705-012,_Berlin,_750-Jahr-Feier,_historischer_Markt,_Haushaltswaren.jpg
+MODELL | 11:21–11:26 | eigenes 3D-Modell aus Code (auf20), Rekonstruktion
+KI | 11:26–11:31 | KI-Illustration, nachgestellte Szene ohne echte Personen (n19_skat)
+FOTO | 11:31–11:36 | 0526 1989 WERNIGERODE (augustus) (14121986400).jpg | Aad van der Drift | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:0526_1989_WERNIGERODE_(augustus)_(14121986400).jpg
+FOTO | 11:36–11:39 | 0527 1989 WERNIGERODE (augustus) (14306722652).jpg | Aad van der Drift | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:0527_1989_WERNIGERODE_(augustus)_(14306722652).jpg
+FOTO | 11:39–11:44 | Bierkasten 001.jpg | Eichinger at German Wikipedia | Public domain | https://commons.wikimedia.org/wiki/File:Bierkasten_001.jpg
+VIDEO | 11:44–11:49 | Thüringen, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 94:13, zugeschnitten und aufgehellt
+FOTO | 11:49–11:53 | Bierkasten.jpg | Stefan Kühn | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bierkasten.jpg
+FOTO | 11:53–11:57 | Aktion Reinheitsgebot für Bier (Kiel 66.708).jpg | Magnussen, Friedrich (1914-1987) | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Aktion_Reinheitsgebot_für_Bier_(Kiel_66.708).jpg
+FOTO | 11:57–12:01 | Wernigerode DDR APR 1990 Sludgeulper Flickr 3702274274 de9c2be71c o.jpg | Sludge G. | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Wernigerode_DDR_APR_1990_Sludgeulper_Flickr_3702274274_de9c2be71c_o.jpg
+VIDEO | 12:01–12:04 | Thüringen, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 94:29, zugeschnitten und aufgehellt
+MODELL | 12:04–12:09 | eigenes 3D-Modell aus Code (wr19), Rekonstruktion
+GRAFIK | 12:09–12:16 | eigene Grafik (n19_hekto), Zahlen siehe Quellen
+STOCK | 12:16–12:20 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/8692/
+STOCK | 12:20–12:23 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/24839/
+FOTO | 12:23–12:27 | Bundesarchiv Bild 183-1987-0622-005, Berlin, Nikolaiviertel, Gaststätte "Zu den Arkaden", Biergarten.jpg | Ritter, Steffen | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0622-005,_Berlin,_Nikolaiviertel,_Gaststätte_"Zu_den_Arkaden",_Biergarten.jpg
+MODELL | 12:27–12:31 | eigenes 3D-Modell aus Code (auf19), Rekonstruktion
+FOTO | 12:31–12:36 | Karo 2000er.jpg | AHTTolkewitz | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Karo_2000er.jpg
+GRAFIK | 12:36–12:41 | eigene Grafik (n18_preis), Zahlen siehe Quellen
+FOTO | 12:41–12:44 | KARO cigarettes Germany ca 1990.jpg | Andreas Franzkowiak (User:Bullenwächter) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:KARO_cigarettes_Germany_ca_1990.jpg
+KI | 12:44–12:48 | KI-Illustration, nachgestellte Szene ohne echte Personen (n18_baustelle)
+FOTO | 12:48–12:51 | Bundesarchiv Bild 183-1982-1117-028, NVA-Truppenbesuch Hoffmann.jpg | Wolfgang Kluge | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-1117-028,_NVA-Truppenbesuch_Hoffmann.jpg
+FOTO | 12:51–12:55 | Bundesarchiv Bild 183-1983-0316-009, Bröthen, Mitglieder der Dorfkapelle.jpg | Rainer Weisflog | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-0316-009,_Bröthen,_Mitglieder_der_Dorfkapelle.jpg
+FOTO | 12:55–13:00 | Bundesarchiv Bild 183-1987-0211-008, Nienhagen, Blick in die Dorfdisco.jpg | Benno Bartocha | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0211-008,_Nienhagen,_Blick_in_die_Dorfdisco.jpg
+FOTO | 13:00–13:03 | Zigarettenschachtel Karo mit Zigarette.jpg | Conrad Nutschan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Zigarettenschachtel_Karo_mit_Zigarette.jpg
+FOTO | 13:03–13:06 | Bundesarchiv Bild 183-1982-0225-022, Berlin, Bauarbeiter, Reparatur von Schornsteinen.jpg | Bernd Settnik | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0225-022,_Berlin,_Bauarbeiter,_Reparatur_von_Schornsteinen.jpg
+FOTO | 13:06–13:09 | Bundesarchiv Bild 183-W0926-0014, Baustelle Suhl-Nord, Brigade Schneider.jpg | Helmut Schaar | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0926-0014,_Baustelle_Suhl-Nord,_Brigade_Schneider.jpg
+MODELL | 13:09–13:13 | eigenes 3D-Modell aus Code (auf18), Rekonstruktion
+FOTO | 13:13–13:17 | Bundesarchiv Bild 183-1982-0419-003, Gera, Bauarbeiter.jpg | Jan Peter Kasper | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0419-003,_Gera,_Bauarbeiter.jpg
+FOTO | 13:17–13:21 | Bundesarchiv Bild 183-1982-1012-003, Berlin-Marzahn, Bauarbeiter im Gespräch, Planierraupe.jpg | Zimmermann, Peter | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-1012-003,_Berlin-Marzahn,_Bauarbeiter_im_Gespräch,_Planierraupe.jpg
+KI | 13:21–13:25 | KI-Illustration, nachgestellte Szene ohne echte Personen (n17_quark)
+MODELL | 13:25–13:30 | eigenes 3D-Modell aus Code (wr17), Rekonstruktion
+FOTO | 13:30–13:34 | DDR Einkaufsnetz 161943.jpg | Totalmoser | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:DDR_Einkaufsnetz_161943.jpg
+FOTO | 13:34–13:38 | Bundesarchiv Bild 183-1989-0407-015, Kramsdorf, Krippenkinder beim Essen.jpg | Hirndorf, Heinz | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0407-015,_Kramsdorf,_Krippenkinder_beim_Essen.jpg
+STOCK | 13:38–13:43 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/52209/
+FOTO | 13:43–13:48 | Nährmittel und Backwaren in einem Co-op-Supermarkt (Kiel 46.535).jpg | Magnussen, Friedrich (1914-1987) | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Nährmittel_und_Backwaren_in_einem_Co-op-Supermarkt_(Kiel_46.535).jpg
+FOTO | 13:48–13:50 | Bundesarchiv Bild 183-Z0120-310, Rockendorf, Industrielle Milchviehanlage.jpg | Hubert Link | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z0120-310,_Rockendorf,_Industrielle_Milchviehanlage.jpg
+FOTO | 13:50–13:56 | Bundesarchiv Bild 183-1985-1222-006, Berlin, Weißen See, Café "Milchhäuschen".jpg | Mellahn | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1222-006,_Berlin,_Weißen_See,_Café_"Milchhäuschen".jpg
+GRAFIK | 13:56–14:02 | eigene Grafik (n17_packung), Zahlen siehe Quellen
+FOTO | 14:02–14:05 | Bundesarchiv Bild 183-76093-0001, LPG Schenkendorf, Blick in eine Kinderkrippe.jpg | Helmut Schaar | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-76093-0001,_LPG_Schenkendorf,_Blick_in_eine_Kinderkrippe.jpg
+VIDEO | 14:05–14:09 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 50:31, zugeschnitten und aufgehellt
+MODELL | 14:09–14:12 | eigenes 3D-Modell aus Code (auf17), Rekonstruktion
+KI | 14:12–14:18 | KI-Illustration, nachgestellte Szene ohne echte Personen (n16_schuppen)
+FOTO | 14:18–14:22 | Pfingsttreffen Puetnitz 2018, Ribnitz-Damgarten (1X7A2535).jpg | Matti Blume | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pfingsttreffen_Puetnitz_2018,_Ribnitz-Damgarten_(1X7A2535).jpg
+FOTO | 14:22–14:26 | MZ ETZ 250 DDR.jpg | Ravaek | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:MZ_ETZ_250_DDR.jpg
+FOTO | 14:26–14:31 | Schnittmodell Antrieb MZ ETZ 250.JPG | Ch vik | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Schnittmodell_Antrieb_MZ_ETZ_250.JPG
+KI | 14:31–14:36 | KI-Illustration, nachgestellte Szene ohne echte Personen (n16_paar)
+FOTO | 14:36–14:40 | MZ ETZ 250 (2).JPG | Ch vik | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:MZ_ETZ_250_(2).JPG
+FOTO | 14:40–14:45 | MZ ETZ 250, Baujahr 1983, im Originalzustand.jpg | Jungmeister | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MZ_ETZ_250,_Baujahr_1983,_im_Originalzustand.jpg
+VIDEO | 14:45–14:49 | Eisenach, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 79:23, zugeschnitten und aufgehellt
+MODELL | 14:49–14:54 | eigenes 3D-Modell aus Code (auf16), Rekonstruktion
+GRAFIK | 14:54–15:04 | eigene Grafik (n16_bestand), Zahlen siehe Quellen
+FOTO | 15:04–15:07 | MZ ETZ250.JPG | Thargor wetton | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:MZ_ETZ250.JPG
+FOTO | 15:07–15:11 | MZ 250 RS.JPG | Ch vik | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:MZ_250_RS.JPG
+FOTO | 15:11–15:15 | Florena-Creme40.jpg | Muldentaler2 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Florena-Creme40.jpg
+KI | 15:15–15:19 | KI-Illustration, nachgestellte Szene ohne echte Personen (n15_dose)
+FOTO | 15:19–15:24 | Florena Teilsortiment.jpg | Benutzer:Stahlkocher | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Florena_Teilsortiment.jpg
+FOTO | 15:24–15:27 | Florena Creme 1994.jpg | MatthiasDD | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Florena_Creme_1994.jpg
+VIDEO | 15:27–15:32 | Eisenach, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 75:09, zugeschnitten und aufgehellt
+MODELL | 15:32–15:37 | eigenes 3D-Modell aus Code (wr15), Rekonstruktion
+FOTO | 15:37–15:40 | Bundesarchiv Bild 183-T0603-0015, Warnemünde, Hochbetrieb am Strand.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-T0603-0015,_Warnemünde,_Hochbetrieb_am_Strand.jpg
+FOTO | 15:40–15:44 | Florena Creme 2007.jpg | Florena_Presse | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Florena_Creme_2007.jpg
+GRAFIK | 15:44–15:51 | eigene Grafik (n15_umsatz), Zahlen siehe Quellen
+VIDEO | 15:51–15:55 | Merkers, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 87:35, zugeschnitten und aufgehellt
+FOTO | 15:55–15:59 | Bundesarchiv Bild 183-W0726-015, Warnemünde, Urlauber in Strandkörben.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0726-015,_Warnemünde,_Urlauber_in_Strandkörben.jpg
+MODELL | 15:59–16:01 | eigenes 3D-Modell aus Code (auf15), Rekonstruktion
+FOTO | 16:01–16:05 | Bundesarchiv Bild 183-1987-0622-018, Warnemünde, leere Strandkörbe.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0622-018,_Warnemünde,_leere_Strandkörbe.jpg
+FOTO | 16:05–16:08 | Bundesarchiv Bild 183-22289-0003, Quaden-Schönfeld, Blick in den Konsum.jpg | Bauernbild | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-22289-0003,_Quaden-Schönfeld,_Blick_in_den_Konsum.jpg
+FOTO | 16:08–16:12 | Bundesarchiv Bild 183-1985-1202-304, Groß Miltzow-Holzendorf, Familienszene.jpg | Benno Bartocha | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1202-304,_Groß_Miltzow-Holzendorf,_Familienszene.jpg
+FOTO | 16:12–16:14 | Konsum-Schmannewitz.jpg | Ghostwriter123 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Konsum-Schmannewitz.jpg
+KI | 16:14–16:20 | KI-Illustration, nachgestellte Szene ohne echte Personen (n14_netz)
+FOTO | 16:20–16:23 | Woserin Konsum-Verkaufsstelle 2011-05-24 100.JPG | photo: Niteshift (talk), driver and motive selection: Klostermönch | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Woserin_Konsum-Verkaufsstelle_2011-05-24_100.JPG
+FOTO | 16:23–16:26 | Bundesarchiv Bild 183-1987-0122-008, Klein Loitz, Dorfstraße, Winter.jpg | Rainer Weisflog | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0122-008,_Klein_Loitz,_Dorfstraße,_Winter.jpg
+FOTO | 16:26–16:31 | Obst- und Gemüseabteilung in einem Co-op-Supermarkt (Kiel 46.533).jpg | Magnussen, Friedrich (1914-1987) | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Obst-_und_Gemüseabteilung_in_einem_Co-op-Supermarkt_(Kiel_46.533).jpg
+VIDEO | 16:31–16:38 | Bad Salzungen, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 83:21, zugeschnitten und aufgehellt
+FOTO | 16:38–16:42 | Bundesarchiv Bild 183-Z0309-014, Leipzig, Grünau, Kaufhalle.jpg | Friedrich Gahlbeck | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z0309-014,_Leipzig,_Grünau,_Kaufhalle.jpg
+MODELL | 16:42–16:45 | eigenes 3D-Modell aus Code (auf14), Rekonstruktion
+GRAFIK | 16:45–16:51 | eigene Grafik (n14_mitglied), Zahlen siehe Quellen
+FOTO | 16:51–16:54 | Bundesarchiv Bild 183-1982-1119-002, Leipzig, Grünau, Kaufhalle.jpg | Friedrich Gahlbeck | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-1119-002,_Leipzig,_Grünau,_Kaufhalle.jpg
+STOCK | 16:54–16:57 | heutige Aufnahme | Pexels | Pexels-Lizenz | https://www.pexels.com/video/7062994/
+STOCK | 16:57–17:00 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/6778/
+KI | 17:00–17:05 | KI-Illustration, nachgestellte Szene ohne echte Personen (n13_speisewagen)
+FOTO | 17:05–17:09 | Speisewagen Mitropa.png | Stefan K-50678 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Speisewagen_Mitropa.png
+FOTO | 17:09–17:13 | Bundesarchiv Bild 183-1989-1202-008, Berlin, Reichsbahn-Sonderzug aus Chemnitz.jpg | Rainer Mittelstädt | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1202-008,_Berlin,_Reichsbahn-Sonderzug_aus_Chemnitz.jpg
+FOTO | 17:13–17:18 | Sugar bowl from the Hotel Continental around 1975 GDR; Rational tableware service designed by product designers Margarete Jahny and Erich Müller for VEB Vereinigte Porzellanwerke Colditz.jpg | Lupus in Saxonia | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sugar_bowl_from_the_Hotel_Continental_around_1975_GDR;_Rational_tableware_service_designed_by_product_designers_Margarete_Jahny_and_Erich_Müller_for_VEB_Vereinigte_Porzellanwerke_Colditz.jpg
+KI | 17:18–17:24 | KI-Illustration, nachgestellte Szene ohne echte Personen (n13_nachts)
+FOTO | 17:24–17:27 | Bundesarchiv Bild 183-1990-0215-314, Erfurt, Hauptbahnhof.jpg | Hirndorf, Heinz | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0215-314,_Erfurt,_Hauptbahnhof.jpg
+FOTO | 17:27–17:30 | Mitropa-Speisewagen - Deutsches Museum Verkehrszentrum.JPG | Mattes | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Mitropa-Speisewagen_-_Deutsches_Museum_Verkehrszentrum.JPG
+VIDEO | 17:30–17:34 | Bahnhof Eisenach, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 72:54, zugeschnitten und aufgehellt
+GRAFIK | 17:34–17:43 | eigene Grafik (n13_verkauf), Zahlen siehe Quellen
+VIDEO | 17:43–17:47 | Bahnhof Eisenach, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 74:03, zugeschnitten und aufgehellt
+FOTO | 17:47–17:51 | MITROPA - Speisewagen - 201005.jpg | TOMMES-WIKI | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:MITROPA_-_Speisewagen_-_201005.jpg
+MODELL | 17:51–17:54 | eigenes 3D-Modell aus Code (auf13), Rekonstruktion
+FOTO | 17:54–17:57 | Weihnachtsdekoration Engel 01.jpg | Geolina163 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Weihnachtsdekoration_Engel_01.jpg
+KI | 17:57–18:00 | KI-Illustration, nachgestellte Szene ohne echte Personen (n12_kran)
+FOTO | 18:00–18:03 | Vero Constuc 200.jpg | Tiefenschaerfe | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Vero_Constuc_200.jpg
+FOTO | 18:03–18:07 | VERO Construc diverse Teile.JPG | Burts | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:VERO_Construc_diverse_Teile.JPG
+FOTO | 18:07–18:11 | VERO Studio - 1.jpg | Aschroet | CC0 | https://commons.wikimedia.org/wiki/File:VERO_Studio_-_1.jpg
+FOTO | 18:11–18:17 | VERO Construc Grundelemente zusammen.jpg | Burts | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:VERO_Construc_Grundelemente_zusammen.jpg
+GRAFIK | 18:17–18:24 | eigene Grafik (n12_staetten), Zahlen siehe Quellen
+FOTO | 18:24–18:29 | Pirna DDR Museum VeroConstruc Elektromotor.jpg | Maddl79 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pirna_DDR_Museum_VeroConstruc_Elektromotor.jpg
+FOTO | 18:29–18:32 | VERO Construc Grundelemente einzeln.jpg | Burts | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:VERO_Construc_Grundelemente_einzeln.jpg
+FOTO | 18:32–18:39 | DDR-Museum Gelenau, Ausstellung Spielzeug (1).jpg | Aagnverglaser | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:DDR-Museum_Gelenau,_Ausstellung_Spielzeug_(1).jpg
+MODELL | 18:39–18:41 | eigenes 3D-Modell aus Code (auf12), Rekonstruktion
+FOTO | 18:41–18:44 | Dreirad aus Holz,VEB VERO.jpg | M_H.DE | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Dreirad_aus_Holz,VEB_VERO.jpg
+FOTO | 18:44–18:48 | 2019-12-07 Wanfrieder Weihnachtsmarkt IMG 7771 edit Christoph Braun.jpg | Christoph Braun | CC0 | https://commons.wikimedia.org/wiki/File:2019-12-07_Wanfrieder_Weihnachtsmarkt_IMG_7771_edit_Christoph_Braun.jpg
+FOTO | 18:48–18:51 | VERO Studio - 2.jpg | Aschroet | CC0 | https://commons.wikimedia.org/wiki/File:VERO_Studio_-_2.jpg
+FOTO | 18:51–18:54 | DDR-Museum Gelenau, Ausstellung Spielzeug (2).jpg | Aagnverglaser | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:DDR-Museum_Gelenau,_Ausstellung_Spielzeug_(2).jpg
+FOTO | 18:54–18:58 | Robotron 1715 PC.jpg | Jamshid Nurkulov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Robotron_1715_PC.jpg
+FOTO | 18:58–19:01 | Bundesarchiv Bild 183-1989-0629-025, VEB Robotron Elektronik Dresden, Schreibmaschine "Erika".jpg | Matthias Hiekel | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0629-025,_VEB_Robotron_Elektronik_Dresden,_Schreibmaschine_"Erika".jpg
+FOTO | 19:01–19:05 | DDR Museum Zeitreise Radebeul Robotron-Computer.jpg | Stefan Kühn | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:DDR_Museum_Zeitreise_Radebeul_Robotron-Computer.jpg
+FOTO | 19:05–19:09 | Bundesarchiv Bild 183-1987-0625-004, VEB Robotron Elektronik Dresden, Computer A 7100.jpg | Häßler, Ulrich | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0625-004,_VEB_Robotron_Elektronik_Dresden,_Computer_A_7100.jpg
+GRAFIK | 19:09–19:15 | eigene Grafik (n11_riese), Zahlen siehe Quellen
+FOTO | 19:15–19:18 | Bundesarchiv Bild 183-1987-1230-017, VEB Robotron Elektronik Dresden, Computer A 7100.jpg | Ulrich Haessler | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-1230-017,_VEB_Robotron_Elektronik_Dresden,_Computer_A_7100.jpg
+VIDEO | 19:18–19:23 | Merkers, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 89:49, zugeschnitten und aufgehellt
+FOTO | 19:23–19:26 | Bundesarchiv Bild 183-1985-0211-021, VEB Robotron Elektronik Dresden, Computer EC 2655M.jpg | Ulrich Haessler | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0211-021,_VEB_Robotron_Elektronik_Dresden,_Computer_EC_2655M.jpg
+FOTO | 19:26–19:29 | Radebeul-DDR-Museum-PersonalComputer-robotron-1715-pCOAn-12-08-2012-1345.jpg | Joachim Köhler | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Radebeul-DDR-Museum-PersonalComputer-robotron-1715-pCOAn-12-08-2012-1345.jpg
+FOTO | 19:29–19:33 | Robotron Datenbank-Software GmbH 01.jpg | Stefan Kühn | CC0 | https://commons.wikimedia.org/wiki/File:Robotron_Datenbank-Software_GmbH_01.jpg
+FOTO | 19:33–19:37 | Robotron 2013 Dresden Stuttgarter Straße 29 Bild1.jpg | Rolf Heinemann | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Robotron_2013_Dresden_Stuttgarter_Straße_29_Bild1.jpg
+FOTO | 19:37–19:40 | Bundesarchiv Bild 183-1987-1001-025, VEB Robotron Elektronik Dresden, Computer A 7100.jpg | Ulrich Haessler | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-1001-025,_VEB_Robotron_Elektronik_Dresden,_Computer_A_7100.jpg
+MODELL | 19:40–19:45 | eigenes 3D-Modell aus Code (auf11), Rekonstruktion
+FOTO | 19:45–19:49 | TSD-robotron-PC1715-kol.jpg | Kolossos | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:TSD-robotron-PC1715-kol.jpg
+FOTO | 19:49–19:52 | Robotron Datenbank-Software GmbH 03.jpg | Stefan Kühn | CC0 | https://commons.wikimedia.org/wiki/File:Robotron_Datenbank-Software_GmbH_03.jpg
+MODELL | 19:52–19:58 | eigenes 3D-Modell aus Code (bil2), Rekonstruktion
+GRAFIK | 19:58–20:12 | eigene Grafik (rl2), Zahlen siehe Quellen
+GRAFIK | 20:12–20:21 | eigene Grafik (abo_b), Zahlen siehe Quellen
+STOCK | 20:21–20:26 | heutige Aufnahme | Pexels | Pexels-Lizenz | https://www.pexels.com/video/10375038/
+KI | 20:26–20:29 | KI-Illustration, nachgestellte Szene ohne echte Personen (n10_ladentisch)
+KI | 20:29–20:35 | KI-Illustration, nachgestellte Szene ohne echte Personen (n10_silvester)
+MODELL | 20:35–20:40 | eigenes 3D-Modell aus Code (wr10), Rekonstruktion
+FOTO | 20:40–20:44 | Luftbild Halberstädter Würstchenfabrik.jpg | Halberstädter Würstchen- und Konservenvertriebs GmbH | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Luftbild_Halberstädter_Würstchenfabrik.jpg
+FOTO | 20:44–20:49 | Halberstadt Würstchenfabrik Fassadenschmuck Detail 1.jpg | Xocolatl (talk) 21:17, 18 April 2015 (UTC) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Halberstadt_Würstchenfabrik_Fassadenschmuck_Detail_1.jpg
+FOTO | 20:49–20:53 | Halberstadt Würstchenfabrik Fassadenschmuck.jpg | Xocolatl (talk) 21:15, 18 April 2015 (UTC) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Halberstadt_Würstchenfabrik_Fassadenschmuck.jpg
+FOTO | 20:53–20:56 | Halberstadt Würstchenfabrik.jpg | Xocolatl (talk) 21:23, 18 April 2015 (UTC) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Halberstadt_Würstchenfabrik.jpg
+STOCK | 20:56–21:02 | heutige Aufnahme | Pexels | Pexels-Lizenz | https://www.pexels.com/video/6825970/
+MODELL | 21:02–21:07 | eigenes 3D-Modell aus Code (auf10), Rekonstruktion
+GRAFIK | 21:07–21:14 | eigene Grafik (n10_arbeit), Zahlen siehe Quellen
+FOTO | 21:14–21:18 | Halberstadt Würstchenfabrik Zaun.jpg | Xocolatl (talk) 21:20, 18 April 2015 (UTC) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Halberstadt_Würstchenfabrik_Zaun.jpg
+FOTO | 21:18–21:22 | Halberstadt Würstchenfabrik Fassadenschmuck Detail 2.jpg | Xocolatl (talk) 21:18, 18 April 2015 (UTC) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Halberstadt_Würstchenfabrik_Fassadenschmuck_Detail_2.jpg
+MODELL | 21:22–21:25 | eigenes 3D-Modell aus Code (wr9), Rekonstruktion
+KI | 21:25–21:30 | KI-Illustration, nachgestellte Szene ohne echte Personen (n09_nougat)
+FOTO | 21:30–21:35 | 30234-Meißen-1980-Weihnachtsmarkt-Brück & Sohn Kunstverlag.jpg | Brück &amp; Sohn Kunstverlag Meißen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:30234-Meißen-1980-Weihnachtsmarkt-Brück_&_Sohn_Kunstverlag.jpg
+FOTO | 21:35–21:39 | Schmalkalden 3.jpg | Aschroet | CC0 | https://commons.wikimedia.org/wiki/File:Schmalkalden_3.jpg
+FOTO | 21:39–21:43 | Bundesarchiv Bild 183-1982-0730-409, Vogtland, Jugendliche beim Camping.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0730-409,_Vogtland,_Jugendliche_beim_Camping.jpg
+FOTO | 21:43–21:47 | Ehemaliges HUSSEL Confiserie Geschäft, Niederstraße 73 in Neuss.jpg | Paintdog | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ehemaliges_HUSSEL_Confiserie_Geschäft,_Niederstraße_73_in_Neuss.jpg
+VIDEO | 21:47–21:50 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 56:46, zugeschnitten und aufgehellt
+VIDEO | 21:50–21:56 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 53:26, zugeschnitten und aufgehellt
+MODELL | 21:56–21:59 | eigenes 3D-Modell aus Code (auf9), Rekonstruktion
+GRAFIK | 21:59–22:04 | eigene Grafik (n09_wachstum), Zahlen siehe Quellen
+FOTO | 22:04–22:10 | Hagen, Confiserie Hussel.jpg | Bärwinkel,Klaus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hagen,_Confiserie_Hussel.jpg
+FOTO | 22:10–22:15 | Ehemaliges HUSSEL Confiserie Geschäft, Niederstraße 73 in Neuss, Ladenlokal.jpg | Paintdog | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ehemaliges_HUSSEL_Confiserie_Geschäft,_Niederstraße_73_in_Neuss,_Ladenlokal.jpg
+MODELL | 22:15–22:19 | eigenes 3D-Modell aus Code (wr8), Rekonstruktion
+KI | 22:19–22:23 | KI-Illustration, nachgestellte Szene ohne echte Personen (n08_klapprad)
+FOTO | 22:23–22:27 | Bundesarchiv Bild 183-1986-0603-021, Chemnitz, Neubaugebiet "Fritz Heckert", Wohnblocks.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0603-021,_Chemnitz,_Neubaugebiet_"Fritz_Heckert",_Wohnblocks.jpg
+FOTO | 22:27–22:30 | Bundesarchiv Bild 183-1986-0917-323, Chemnitz, Neubaugebiet "Fritz Heckert", Spielplatz.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0917-323,_Chemnitz,_Neubaugebiet_"Fritz_Heckert",_Spielplatz.jpg
+GRAFIK | 22:30–22:36 | eigene Grafik (n08_raeder), Zahlen siehe Quellen
+FOTO | 22:36–22:39 | Bundesarchiv Bild 183-1982-0823-006, Chemnitz, Neubaugebiet "Fritz Heckert", "Planschbecken", Grünanlage.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0823-006,_Chemnitz,_Neubaugebiet_"Fritz_Heckert",_"Planschbecken",_Grünanlage.jpg
+STOCK | 22:39–22:43 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/40887/
+STOCK | 22:43–22:47 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/41888/
+FOTO | 22:47–22:51 | Bundesarchiv Bild 183-1989-0403-010, VEB Baureparaturen Friedrichshain, Brigade Piphardt.jpg | Roeske, Robert | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0403-010,_VEB_Baureparaturen_Friedrichshain,_Brigade_Piphardt.jpg
+GRAFIK | 22:51–23:00 | eigene Grafik (n08_2004), Zahlen siehe Quellen
+FOTO | 23:00–23:05 | Bundesarchiv Bild 183-Z0102-009, Maschinenbaubetrieb Mansfeld, Brigade "Valeri Bykowski".jpg | Thomas Lehmann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z0102-009,_Maschinenbaubetrieb_Mansfeld,_Brigade_"Valeri_Bykowski".jpg
+FOTO | 23:05–23:11 | Bundesarchiv Bild 183-1984-1120-330, Schwermaschinenbau "Heinrich Rau" Wildau, Jugendbrigade.jpg | Bundesarchiv, Fotograf unbekannt | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1120-330,_Schwermaschinenbau_"Heinrich_Rau"_Wildau,_Jugendbrigade.jpg
+MODELL | 23:11–23:14 | eigenes 3D-Modell aus Code (auf8), Rekonstruktion
+KI | 23:14–23:18 | KI-Illustration, nachgestellte Szene ohne echte Personen (n07_waesche)
+FOTO | 23:18–23:21 | Bundesarchiv Bild 183-U0410-026, Flöha, Schwatz beim Wäschetrocknen.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-U0410-026,_Flöha,_Schwatz_beim_Wäschetrocknen.jpg
+FOTO | 23:21–23:26 | 2014 DDR-Waschmittel.jpg | Derbrauni | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2014_DDR-Waschmittel.jpg
+MODELL | 23:26–23:29 | eigenes 3D-Modell aus Code (wr7), Rekonstruktion
+GRAFIK | 23:29–23:34 | eigene Grafik (n07_anteil), Zahlen siehe Quellen
+FOTO | 23:34–23:38 | Henkel-Museum Genthin 01.jpg | Georgfotoart | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Henkel-Museum_Genthin_01.jpg
+FOTO | 23:38–23:44 | Henkel-Museum Genthin 02.jpg | Georgfotoart | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Henkel-Museum_Genthin_02.jpg
+FOTO | 23:44–23:47 | Waschmaschine WM66.jpg | Lunaris2 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Waschmaschine_WM66.jpg
+MODELL | 23:47–23:52 | eigenes 3D-Modell aus Code (auf7), Rekonstruktion
+STOCK | 23:52–23:56 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/45121/
+STOCK | 23:56–23:59 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/29445/
+FOTO | 23:59–24:03 | Henkel-Museum Genthin 03.jpg | Georgfotoart | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Henkel-Museum_Genthin_03.jpg
+FOTO | 24:03–24:06 | Henkel-Museum Genthin 05.jpg | Georgfotoart | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Henkel-Museum_Genthin_05.jpg
+VIDEO | 24:06–24:13 | Rasdorf, November 1989 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 11:49, zugeschnitten und aufgehellt
+MODELL | 24:13–24:17 | eigenes 3D-Modell aus Code (wr6), Rekonstruktion
+GRAFIK | 24:17–24:24 | eigene Grafik (n06_stueck), Zahlen siehe Quellen
+FOTO | 24:24–24:29 | Bundesarchiv Bild 183-69929-0001, Reifenwerk Fürstenwalde, Jugendbrigade "Max Reimann".jpg | Schreiber | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-69929-0001,_Reifenwerk_Fürstenwalde,_Jugendbrigade_"Max_Reimann".jpg
+FOTO | 24:29–24:33 | PKW Trabant Reparatur.jpg | Gerd Danigel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:PKW_Trabant_Reparatur.jpg
+KI | 24:33–24:36 | KI-Illustration, nachgestellte Szene ohne echte Personen (n06_garage)
+VIDEO | 24:36–24:40 | Vacha, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 93:58, zugeschnitten und aufgehellt
+GRAFIK | 24:40–24:51 | eigene Grafik (n06_jahre), Zahlen siehe Quellen
+FOTO | 24:51–24:55 | Trabant 601 Kombi.jpg | Rderijcke | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Trabant_601_Kombi.jpg
+VIDEO | 24:55–24:59 | Osthessen, November 1989 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 10:43, zugeschnitten und aufgehellt
+MODELL | 24:59–25:03 | eigenes 3D-Modell aus Code (auf6), Rekonstruktion
+FOTO | 25:03–25:07 | Trabant 601 S de Luxe from 1986 original condition IV.jpg | Max schwalbe | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Trabant_601_S_de_Luxe_from_1986_original_condition_IV.jpg
+FOTO | 25:07–25:10 | Parked Trabants, Neubrandenburg, DDR. Jan 1990 (2851096154).jpg | Felix O | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Parked_Trabants,_Neubrandenburg,_DDR._Jan_1990_(2851096154).jpg
+FOTO | 25:10–25:12 | 9 November 1989 Kurort Rathen,DDR, with Trabant. (4087380294).jpg | Felix O | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:9_November_1989_Kurort_Rathen,DDR,_with_Trabant._(4087380294).jpg
+KI | 25:12–25:17 | KI-Illustration, nachgestellte Szene ohne echte Personen (n05_loeffel)
+MODELL | 25:17–25:21 | eigenes 3D-Modell aus Code (wr5), Rekonstruktion
+GRAFIK | 25:21–25:28 | eigene Grafik (n05_nuss), Zahlen siehe Quellen
+STOCK | 25:28–25:32 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/3797/
+FOTO | 25:32–25:35 | Bundesarchiv Bild 183-U0626-0019, Suhl, Blick in Wohnzimmer, Schrankwand.jpg | Helmut Schaar | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-U0626-0019,_Suhl,_Blick_in_Wohnzimmer,_Schrankwand.jpg
+FOTO | 25:35–25:40 | Radebeul Nudossi (04).jpg | Jbergner | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Radebeul_Nudossi_(04).jpg
+FOTO | 25:40–25:43 | Radebeul Nudossi (01).jpg | Jbergner | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Radebeul_Nudossi_(01).jpg
+FOTO | 25:43–25:47 | Radebeul Nudossi (03).jpg | Jbergner | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Radebeul_Nudossi_(03).jpg
+STOCK | 25:47–25:51 | heutige Aufnahme | Pexels | Pexels-Lizenz | https://www.pexels.com/video/7841668/
+VIDEO | 25:51–25:55 | Eisenach, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 74:33, zugeschnitten und aufgehellt
+MODELL | 25:55–25:59 | eigenes 3D-Modell aus Code (auf5), Rekonstruktion
+FOTO | 25:59–26:03 | Wohnzimmer im DDR Museum.jpg | Simone Uthleb | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Wohnzimmer_im_DDR_Museum.jpg
+FOTO | 26:03–26:06 | DDR-Museum Pirna Wohnzimmer 2015-01-17.JPG | Toffel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:DDR-Museum_Pirna_Wohnzimmer_2015-01-17.JPG
+MODELL | 26:06–26:10 | eigenes 3D-Modell aus Code (wr4), Rekonstruktion
+FOTO | 26:10–26:13 | Zwiebelmuster Stempel Triptis-Porzellan.JPG | Angela Huster | CC0 | https://commons.wikimedia.org/wiki/File:Zwiebelmuster_Stempel_Triptis-Porzellan.JPG
+FOTO | 26:13–26:18 | Kaffeetafel bei mir (von oben) - LABW - Staatsarchiv Freiburg W 134 Nr. 003741A.jpg | This image was catalogued by Staatsarchiv Freiburg of the Landesarchiv Baden-Württemberg under ID: W 134 Nr. 003741A. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kaffeetafel_bei_mir_(von_oben)_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._003741A.jpg
+KI | 26:18–26:23 | KI-Illustration, nachgestellte Szene ohne echte Personen (n04_kaffeetafel)
+VIDEO | 26:23–26:28 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 49:49, zugeschnitten und aufgehellt
+FOTO | 26:28–26:31 | Alte Porzellanfabrik Freiberg 1.JPG | Dr. Bernd Gross | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Alte_Porzellanfabrik_Freiberg_1.JPG
+FOTO | 26:31–26:40 | Bundesarchiv Bild 183-1989-0823-023, Bez. Potsdam, Keramikwerkstatt Marwitz.jpg | Gabriele Senft | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0823-023,_Bez._Potsdam,_Keramikwerkstatt_Marwitz.jpg
+GRAFIK | 26:40–26:49 | eigene Grafik (n04_kahla), Zahlen siehe Quellen
+MODELL | 26:49–26:53 | eigenes 3D-Modell aus Code (auf4), Rekonstruktion
+FOTO | 26:53–26:55 | StaatsratsgebäudeTafelgedeckL1130329 (2).jpg | Sol Octobris | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:StaatsratsgebäudeTafelgedeckL1130329_(2).jpg
+KI | 26:55–27:00 | KI-Illustration, nachgestellte Szene ohne echte Personen (n03_onkel)
+MODELL | 27:00–27:03 | eigenes 3D-Modell aus Code (wr3), Rekonstruktion
+FOTO | 27:03–27:07 | Bundesarchiv Bild 183-1984-0410-023, Berlin, Familienfeier.jpg | Klaus Franke | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-0410-023,_Berlin,_Familienfeier.jpg
+FOTO | 27:07–27:11 | DDR-Museum Berlin Wohnzimmer 01.jpg | User:FA2010 | Public domain | https://commons.wikimedia.org/wiki/File:DDR-Museum_Berlin_Wohnzimmer_01.jpg
+FOTO | 27:11–27:15 | Bundesarchiv Bild 183-1983-0327-008, Torgelow, Jugendweihe, Gratulation.jpg | Benno Bartocha | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-0327-008,_Torgelow,_Jugendweihe,_Gratulation.jpg
+FOTO | 27:15–27:19 | Bundesarchiv Bild 183-1984-1031-300, Rostock, Blick in Wohnzimmer.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1031-300,_Rostock,_Blick_in_Wohnzimmer.jpg
+FOTO | 27:19–27:22 | Frischfleischtheke in einem Co-op-Supermarkt (Kiel 46.534).jpg | Magnussen, Friedrich (1914-1987) | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Frischfleischtheke_in_einem_Co-op-Supermarkt_(Kiel_46.534).jpg
+VIDEO | 27:22–27:25 | Rasdorf, November 1989 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 12:03, zugeschnitten und aufgehellt
+FOTO | 27:25–27:30 | DDR-Museum Berlin Wohnzimmer detail 01.jpg | User:FA2010 | Public domain | https://commons.wikimedia.org/wiki/File:DDR-Museum_Berlin_Wohnzimmer_detail_01.jpg
+FOTO | 27:30–27:36 | Bundesarchiv Bild 183-1988-1225-012, Berlin, Blick in Wohnzimmer.jpg | Klaus Franke | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-1225-012,_Berlin,_Blick_in_Wohnzimmer.jpg
+GRAFIK | 27:36–27:40 | eigene Grafik (n03_flaschen), Zahlen siehe Quellen
+MODELL | 27:40–27:45 | eigenes 3D-Modell aus Code (auf3), Rekonstruktion
+FOTO | 27:45–27:48 | Bundesarchiv Bild 183-1982-0712-301, Raun, Blick in Wohnzimmer.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0712-301,_Raun,_Blick_in_Wohnzimmer.jpg
+FOTO | 27:48–27:51 | DDR-Museum Gelenau, Ausstellung Wohnzimmer.jpg | Aagnverglaser | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:DDR-Museum_Gelenau,_Ausstellung_Wohnzimmer.jpg
+KI | 27:51–27:55 | KI-Illustration, nachgestellte Szene ohne echte Personen (n02_schublade)
+FOTO | 27:55–27:59 | Bundesarchiv Bild 183-W0129-0018, Leipzig, Apothekerin, Rezepturraum.jpg | Waltraud Grubitzsch | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0129-0018,_Leipzig,_Apothekerin,_Rezepturraum.jpg
+MODELL | 27:59–28:04 | eigenes 3D-Modell aus Code (wr2), Rekonstruktion
+FOTO | 28:04–28:09 | Bundesarchiv Bild 183-W1229-0006, Cottbus, "Löwen-Apotheke", Innenansicht.jpg | Gabriele Senft | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W1229-0006,_Cottbus,_"Löwen-Apotheke",_Innenansicht.jpg
+FOTO | 28:09–28:13 | Bundesarchiv Bild 183-1989-0210-033, Gnewitz, Gemeindeschwesternstation.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0210-033,_Gnewitz,_Gemeindeschwesternstation.jpg
+FOTO | 28:13–28:17 | Bundesarchiv Bild 183-W0923-011, VEB Berlin-Chemie, junge Neuerer.jpg | Bernd Settnik | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0923-011,_VEB_Berlin-Chemie,_junge_Neuerer.jpg
+FOTO | 28:17–28:20 | Bundesarchiv Bild 183-1987-0108-303, Pharmazeutisches Labor.jpg | Wolfried Paetzold | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0108-303,_Pharmazeutisches_Labor.jpg
+FOTO | 28:20–28:23 | Bundesarchiv Bild 183-55555-0002, VEB Berlin-Chemie, Auszeichnung von Frauen.jpg | Hoymann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-55555-0002,_VEB_Berlin-Chemie,_Auszeichnung_von_Frauen.jpg
+VIDEO | 28:23–28:30 | Eisenach, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 75:19, zugeschnitten und aufgehellt
+MODELL | 28:30–28:32 | eigenes 3D-Modell aus Code (auf2), Rekonstruktion
+GRAFIK | 28:32–28:39 | eigene Grafik (n02_leute), Zahlen siehe Quellen
+FOTO | 28:39–28:43 | Bundesarchiv Bild 183-62018-0004, Produktionsverpflichtungen im VEB Berlin-Chemie.jpg | Erich Zühlsdorf | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-62018-0004,_Produktionsverpflichtungen_im_VEB_Berlin-Chemie.jpg
+VIDEO | 28:43–28:46 | Eisenach, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 75:26, zugeschnitten und aufgehellt
+FOTO | 28:46–28:50 | Bundesarchiv Bild 183-W0129-0020, Leipzig, Apotheke, "Zum weißen Adler".jpg | Waltraud Grubitzsch | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0129-0020,_Leipzig,_Apotheke,_"Zum_weißen_Adler".jpg
+MODELL | 28:50–28:57 | eigenes 3D-Modell aus Code (bil3), Rekonstruktion
+GRAFIK | 28:57–29:09 | eigene Grafik (rl3), Zahlen siehe Quellen
+KI | 29:09–29:14 | KI-Illustration, nachgestellte Szene ohne echte Personen (n01_korken)
+STOCK | 29:14–29:18 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/51549/
+KI | 29:18–29:21 | KI-Illustration, nachgestellte Szene ohne echte Personen (n01_brigade)
+FOTO | 29:21–29:24 | 2024RotkaeppchenErlebnisweltFass.jpg | Stefan Oemisch | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2024RotkaeppchenErlebnisweltFass.jpg
+FOTO | 29:24–29:27 | Cuvéefass.jpg | Je-str | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Cuvéefass.jpg
+FOTO | 29:27–29:29 | Bundesarchiv Bild 183-1985-0524-032, Berlin, XII. FDJ-Parlament, Abschlussfeier.jpg | Zimmermann, Peter | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0524-032,_Berlin,_XII._FDJ-Parlament,_Abschlussfeier.jpg
+GRAFIK | 29:29–29:40 | eigene Grafik (n01_absturz), Zahlen siehe Quellen
+VIDEO | 29:40–29:44 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 48:41, zugeschnitten und aufgehellt
+FOTO | 29:44–29:47 | Bundesarchiv Bild 183-1990-1003-012, Berlin, Unter den Linden, Vereinigungsfeier.jpg | Bernd Settnik | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-1003-012,_Berlin,_Unter_den_Linden,_Vereinigungsfeier.jpg
+FOTO | 29:47–29:50 | Bundesarchiv Bild 183-1986-0226-302, VEB Baureparaturen Prenzlauer Berg, Brigade Herbert Meyer.jpg | Sturm, Horst | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0226-302,_VEB_Baureparaturen_Prenzlauer_Berg,_Brigade_Herbert_Meyer.jpg
+FOTO | 29:50–29:54 | Bundesarchiv Bild 183-Z0305-003, WBK Suhl, Brigade Hoffmann.jpg | Helmut Schaar | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z0305-003,_WBK_Suhl,_Brigade_Hoffmann.jpg
+FOTO | 29:54–29:57 | Bundesarchiv Bild 183-T0831-0023, VEB Narva Kombinat Berliner Glühlampenwerk, Brigade "Lunochod".jpg | Zimmermann, Peter | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-T0831-0023,_VEB_Narva_Kombinat_Berliner_Glühlampenwerk,_Brigade_"Lunochod".jpg
+STOCK | 29:57–30:01 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/51559/
+FOTO | 30:01–30:04 | Villa G v Mumm Hajo Rüter Eltville am Rhein (01).jpg | Marion Halft | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Villa_G_v_Mumm_Hajo_Rüter_Eltville_am_Rhein_(01).jpg
+GRAFIK | 30:04–30:10 | eigene Grafik (n01_eltville), Zahlen siehe Quellen
+FOTO | 30:10–30:14 | EltvilleVillaMummVillaHajoRüter.JPG | Brühl | Public domain | https://commons.wikimedia.org/wiki/File:EltvilleVillaMummVillaHajoRüter.JPG
+MODELL | 30:14–30:18 | eigenes 3D-Modell aus Code (auf1), Rekonstruktion
+STOCK | 30:18–30:21 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/52415/
+STOCK | 30:21–30:24 | heutige Aufnahme | Mixkit | Mixkit Free License | https://mixkit.co/free-stock-video/51554/
+MODELL | 30:24–30:37 | eigenes 3D-Modell aus Code (ende), Rekonstruktion
+FOTO | 30:37–30:46 | Bundesarchiv Bild 183-1985-0205-306, Leipzig, Grünau, Wohnblocks, Kaufhalle.jpg | Friedrich Gahlbeck | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0205-306,_Leipzig,_Grünau,_Wohnblocks,_Kaufhalle.jpg
+MODELL | 30:46–31:01 | eigenes 3D-Modell aus Code (aus), Rekonstruktion
+
+Vorschaubilder A und B: KI-Illustration, Preisschild und Schrift gesetzt.
+Musik (Freesound, CC0 1.0): 2020-04-12 Keys (Nr. 514469); Acoustic loop (Nr. 718173); Andrey Psyche - 1 18 21 instrumental original  (Nr. 555727); Brylie Christopher Oxley - guitar - 2018-08-25 (Nr. 437642); Calming Piano Loop 60bpm (Nr. 679738); Gentle Subtle guitar background noise for Game fil (Nr. 780545); Lobby Bossa Elevator Jazz Music Loop  (Nr. 883494); Minimalist vibraphone ambience (Nr. 706092); Nostalgic Loop 70 BPM B Major  (Nr. 843427)
+Geräusche: Sonniss GDC-Bibliothek (lizenzfrei), Freesound (CC0).
