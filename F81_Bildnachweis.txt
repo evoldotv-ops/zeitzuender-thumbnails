@@ -1,5 +1,5 @@
 BILDNACHWEIS Zeitzünder F81 „30 DDR-Dinge aus den 80ern: heute wertlos oder ein Vermögen? Teil 2“
-251 Fotos aus Wikimedia Commons, 43 Bewegtbild-Clips von Mixkit, 31 KI-Symbolbilder (keine historischen Aufnahmen).
+317 Fotos aus Wikimedia Commons, 1 Filmausschnitt von 1994 aus dem Internet Archive, 15 Bewegtbild-Clips von Mixkit, 31 KI-Illustrationen (keine historischen Aufnahmen).
 Format: Datei auf Wikimedia Commons · Urheber · Lizenz · Lizenztext
 
 File:Bundesarchiv Bild 183-1984-1009-500, Wohnung von Max Liebermann.jpg · Bundesarchiv, Fotograf unbekannt · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
@@ -254,52 +254,95 @@ File:AmtNeuhaus Grenzturm Darchau.jpg · Christian Fischer · CC BY-SA 4.0 · ht
 File:BoizenburgGrenzturm.jpg · Global Fish · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
 File:Grenzkontrollturm Sude Mai 1990.jpg · Infestus 969 · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
 
-Bewegtbild (Mixkit Stock Video Free License, kommerzielle Nutzung frei, ohne Namensnennungspflicht; als Symbolbild verwendet):
-n30/fg_mk47499.mp4 · Mixkit https://mixkit.co (Video 47499) · Mixkit Stock Video Free License
-n30/fg_mk46722.mp4 · Mixkit https://mixkit.co (Video 46722) · Mixkit Stock Video Free License
-n30/fg_mk48377.mp4 · Mixkit https://mixkit.co (Video 48377) · Mixkit Stock Video Free License
-n30/fg_mk48460.mp4 · Mixkit https://mixkit.co (Video 48460) · Mixkit Stock Video Free License
+Fotos, Fassung 2 (zugeschnitten, mit Kamerafahrt; Zeit im Film · Datei · Urheber · Lizenz):
+1:04 · File:Meissen-Porcelain-Table.JPG · Ingersoll, photo taken myself, 18.08.2005 · Public domain
+1:10 · File:Hammer für Richter oder Auktionator (14614719699).jpg · Tim Reckmann from Hamm, Deutschland · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+1:13 · File:33356-Meißen-2008-Porzellanfiguren, Zwiebelmuster Ziegenbock-Brück & Sohn Kunstverlag.jpg · Studio WIR · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+1:30 · File:DDR-Museum Gelenau, Ausstellung Elektronische Geräte.jpg · Aagnverglaser · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+1:33 · File:Zittau Panorama.jpg · Jürgen Lindert, Lindi44 · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+1:37 · File:Lange strasse Blickrichtung Dohnaische Strasse 6400dpi 1980.jpg · VSchagow · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+1:41 · File:20180208 172916 February 2018 in Dresden.jpg · Rakoon · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+1:44 · File:Amiga 50111 (1959) Sonja Siewert u. Werner Haß, сторона 1.jpg · Retired electrician · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+1:48 · File:Bundesarchiv Bild 183-N0613-0028, Berlin, Amiga-Platte zur Fußball-Weltmeisterschaft.jpg · Hartmut Reiche · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+1:52 · File:2021-08-19 DDR-Museum Thale 026.jpg · Stefan Kühn · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+2:07 · File:20190530 Dresden - Die Welt der DDR - 053.jpg · Stefan Kühn · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+2:12 · File:2019-08-09 N’Ostalgiemuseum Leipzig 05.jpg · Stefan Kühn · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+2:15 · File:20190722 105942 DDR Museum.jpg · Rakoon · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+3:49 · File:Ballenstedt, Stadtmuseum, Wandteller.jpg · Dguendel · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+3:53 · File:Freiberg, das Stadt- und Bergbaumuseum.JPG · Dguendel · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+3:57 · File:20181106800DR Muldenhütten (Freiberg) Muldenhütte.jpg · Jörg Blobelt · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+6:15 · File:Drei Eierbecher Huhn.jpg · Maddl79 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+6:19 · File:Eierbecher DDR Huhn Sonja Plastic 1.jpg · Maddl79 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+6:25 · File:Wolkenstein. Erzgebirge, Sachsen IMG 8663WI.jpg · Kora27 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+7:09 · File:ORWO Color Negative.jpg · Veera.sj · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+7:13 · File:Bundesarchiv Bild 183-1985-0407-003, Berlin, Jugendweihe, Teilnehmer.jpg · Klaus Franke · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+7:30 · File:ORWO NP20 Film. (3987787866).jpg · Sludge G · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+7:33 · File:ORWO Filmstreifen-Diapositivklarsichthülle 1980er Jahre II.JPG · Frze · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+7:36 · File:Кассета ORWO CHROM UT-18 ГДР, 1983 год.jpg · Andshel · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+7:41 · File:ORWO UN54 (2020).jpg · Noc0re0 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+8:05 · File:Crystal glass.jpg · Paolo Neo · Public domain
+8:09 · File:Fotothek df n-27 0000047 Glaswerk.jpg · Eugen Nosko · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+8:28 · File:Kristallrömer 2015.jpg · VSchagow · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+8:33 · File:Poststelle, Bahnhof Fröttstädt, DDR August 1989.jpg · Felix O · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+9:10 · File:Strehla 1293.jpg · Joostik · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+9:14 · File:Strehla 1455.jpg · Joostik · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+9:18 · File:Strehla 1459.jpg · Joostik · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+9:29 · File:Bundesarchiv Bild 183-1989-0823-024, Bez. Potsdam, Keramikwerkstatt Marwitz.jpg · Bundesarchiv, Fotograf unbekannt · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+9:32 · File:Strehla 1418 bottom.jpg · Joostik · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+9:35 · File:Haldensleben, Museum, Arbeitsplatz eines Porzellanmalers.jpg · Dguendel · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+13:15 · File:Holzfigur Nußknacker. Erzgebirgische Volkskunst 2H1A5584WI.jpg · Kora27 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+13:19 · File:Rauchender Räuchermann Förster.jpg · Paintler · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+13:31 · File:Mauersberger-Museum, Erzgebirgische Volkskunst in der Hutzenstube.jpg · Aagnverglaser · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+13:38 · File:Holzfigur Nußknacker. Erzgebirgische Volkskunst 2H1A1021WI.jpg · Kora27 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+13:42 · File:Räuchermann. Erzgebirgische Volkskunst. 2H1A0885WI.jpg · Kora27 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+13:46 · File:Seiffen, Erzgebirgischen Freilichtmuseum, Reifendreherei.JPG · Dguendel · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+15:14 · File:Bundesarchiv Bild 183-N0815-0323, Blick in Wohnzimmer, Schrankwand.jpg · Peter Heinz Junge · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+15:19 · File:Bundesarchiv Bild 183-1989-1101-414, Berlin, Helga Hahnemann im "Kessel Buntes".jpg · Klaus Franke · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+16:03 · File:Bundesarchiv Bild 183-S0313-0139, Leipzig, Frühjahrsmesse, Teleskop, Doppelastrograph.jpg · Hubert Link · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+16:08 · File:GDR Patriotic Order of Merit all 3 classes.jpg · Fdutil · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+18:07 · File:Bundesarchiv Bild 183-1986-0902-105, Leipzig, Herbstmesse, Halle 14, VEB Carl Zeiss Jena.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+18:15 · File:Bundesarchiv Bild 183-47667-0002, VEB Holzbau Leipzig, Ausstellung von Gartenlauben.jpg · Wilhelm Biscan · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+18:26 · File:Bundesarchiv Bild 183-1987-0119-001, VEB Carl Zeiss Jena, Gebäude.jpg · Jan Peter Kasper · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+18:29 · File:Bundesarchiv Bild 183-1988-0115-001, VEB Carl Zeiss Jena, Linsen.jpg · Jan Peter Kasper · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+18:33 · File:Bundesarchiv Bild 183-1988-0115-003, VEB Carl Zeiss Jena, Linsen.jpg · Jan Peter Kasper · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+18:55 · File:Jena Zeiss 1986-07-14 03.jpg · Michael Köhler · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+18:59 · File:Bundesarchiv Bild 183-1987-0323-302, VEB Carl Zeiss Jena, Feinmechaniker.jpg · Jan Peter Kasper · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+19:04 · File:VEB Carl Zeiss Jena Eingang. Fabrik mit Werbung 40 Jahrestag der DDR Aug 1989.jpg · Felix O · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+22:14 · File:Bundesarchiv Bild 183-1986-0117-015, Radebeul, Jugendstunde in Sternwarte.jpg · Ulrich Haessler · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+22:17 · File:Bundesarchiv Bild 183-G1211-0014-001, Eilenburg, Jugendstunde in der Sternwarte.jpg · Wolfgang Kluge · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+22:30 · File:DDR-Museum Gelenau, Ausstellung Schulzimmer (2).jpg · Aagnverglaser · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+22:33 · File:Pirna DDR Museum Physikexperiment1.jpg · Maddl79 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+22:37 · File:VEB Carl Zeiss Jena. Haupteingang, Verwaltungsgebauede, DDR May 1990.jpg · Felix O · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+24:49 · File:Fotothek df roe-neg 0006181 030 Messestand mit Akkordeons der Firma Weltmeister.jpg · Roger Rössing / Renate Rössing · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+24:54 · File:Fotothek df roe-neg 0006711 035 Drei Akkordeons des VEB Klingenthaler Harmonikawerke, Marke "Weltmeister", auf d.jpg · Roger Rössing / Renate Rössing · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+25:00 · File:VEB Klingenthaler Harmonikawerke Klingenthal.jpg · ChickSR · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+25:04 · File:Musikstadt Klingenthal 1993 (3138400491).jpg · Sludge G · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+29:38 · File:Bundesarchiv Bild 183-82799-0002, Berlin, Mühlendamm, Staatliche Münze.jpg · Mellahn · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+29:41 · File:Münzprägeanstalt der Alten Münze Berlin-Mitte.jpg · Singlespeedfahrer · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+29:53 · File:Bundesarchiv Bild 183-1986-1031-016, Görlitz, "Centrum"-Warenhaus, Innenansicht.jpg · Matthias Hiekel · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+29:58 · File:Hammer-gbad3af78e 1920.jpg · succo · CC0 · https://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Filmaufnahme von 1994 (Internet Archive):
+18:11 · Key B. Hacker, Manfred L. Schuermann (BrainWARe): EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 · CC0 1.0 · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 · Quelle ab 72:04, zugeschnitten
+
+Bewegtbild (Mixkit Stock Video Free License, kommerzielle Nutzung frei, ohne Namensnennungspflicht; im Bild als Symbolbild markiert):
 n30/fg_mk5036.mp4 · Mixkit https://mixkit.co (Video 5036) · Mixkit Stock Video Free License
 n21/fg_mk18288.mp4 · Mixkit https://mixkit.co (Video 18288) · Mixkit Stock Video Free License
-n07/fg_mk45083.mp4 · Mixkit https://mixkit.co (Video 45083) · Mixkit Stock Video Free License
-n07/fg_mk32080.mp4 · Mixkit https://mixkit.co (Video 32080) · Mixkit Stock Video Free License
-n13/fg_mk14091.mp4 · Mixkit https://mixkit.co (Video 14091) · Mixkit Stock Video Free License
-n12/fg_mk47104.mp4 · Mixkit https://mixkit.co (Video 47104) · Mixkit Stock Video Free License
-n09/fg_mk23258.mp4 · Mixkit https://mixkit.co (Video 23258) · Mixkit Stock Video Free License
-n09/fg_mk23615.mp4 · Mixkit https://mixkit.co (Video 23615) · Mixkit Stock Video Free License
-n02/fg_mk22168.mp4 · Mixkit https://mixkit.co (Video 22168) · Mixkit Stock Video Free License
-n02/fg_mk31100.mp4 · Mixkit https://mixkit.co (Video 31100) · Mixkit Stock Video Free License
 n27/fg_mk2248.mp4 · Mixkit https://mixkit.co (Video 2248) · Mixkit Stock Video Free License
 n27/fg_mk777.mp4 · Mixkit https://mixkit.co (Video 777) · Mixkit Stock Video Free License
-n24/fg_mk47099.mp4 · Mixkit https://mixkit.co (Video 47099) · Mixkit Stock Video Free License
-n24/fg_mk47301.mp4 · Mixkit https://mixkit.co (Video 47301) · Mixkit Stock Video Free License
-n24/fg_mk47098.mp4 · Mixkit https://mixkit.co (Video 47098) · Mixkit Stock Video Free License
 n24/fg_mk49652.mp4 · Mixkit https://mixkit.co (Video 49652) · Mixkit Stock Video Free License
-n18/fg_mk20438.mp4 · Mixkit https://mixkit.co (Video 20438) · Mixkit Stock Video Free License
-n18/fg_mk39500.mp4 · Mixkit https://mixkit.co (Video 39500) · Mixkit Stock Video Free License
 n18/fg_mk772.mp4 · Mixkit https://mixkit.co (Video 772) · Mixkit Stock Video Free License
-n18/fg_mk14501.mp4 · Mixkit https://mixkit.co (Video 14501) · Mixkit Stock Video Free License
 n25/fg_mk43011.mp4 · Mixkit https://mixkit.co (Video 43011) · Mixkit Stock Video Free License
-n28/fg_mk20301.mp4 · Mixkit https://mixkit.co (Video 20301) · Mixkit Stock Video Free License
-n22/fg_mk32170.mp4 · Mixkit https://mixkit.co (Video 32170) · Mixkit Stock Video Free License
-n22/fg_mk32085.mp4 · Mixkit https://mixkit.co (Video 32085) · Mixkit Stock Video Free License
-n23/fg_mk26757.mp4 · Mixkit https://mixkit.co (Video 26757) · Mixkit Stock Video Free License
-n25/fg_mk46582.mp4 · Mixkit https://mixkit.co (Video 46582) · Mixkit Stock Video Free License
-n16/fg_mk46291.mp4 · Mixkit https://mixkit.co (Video 46291) · Mixkit Stock Video Free License
 n21/fg_mk10395.mp4 · Mixkit https://mixkit.co (Video 10395) · Mixkit Stock Video Free License
 n23/fg_mk22734.mp4 · Mixkit https://mixkit.co (Video 22734) · Mixkit Stock Video Free License
 n23/fg_mk51571.mp4 · Mixkit https://mixkit.co (Video 51571) · Mixkit Stock Video Free License
 n23/fg_mk51569.mp4 · Mixkit https://mixkit.co (Video 51569) · Mixkit Stock Video Free License
-n23/fg_mk46972.mp4 · Mixkit https://mixkit.co (Video 46972) · Mixkit Stock Video Free License
 hook/fg_mk4147.mp4 · Mixkit https://mixkit.co (Video 4147) · Mixkit Stock Video Free License
-hook/fg_mk48329.mp4 · Mixkit https://mixkit.co (Video 48329) · Mixkit Stock Video Free License
-bilanz2/fg_mk15661.mp4 · Mixkit https://mixkit.co (Video 15661) · Mixkit Stock Video Free License
 bilanz2/fg_mk13807.mp4 · Mixkit https://mixkit.co (Video 13807) · Mixkit Stock Video Free License
 n14/fg_mk49651.mp4 · Mixkit https://mixkit.co (Video 49651) · Mixkit Stock Video Free License
 n08/fg_mk222.mp4 · Mixkit https://mixkit.co (Video 222) · Mixkit Stock Video Free License
-n13/fg_mk48953.mp4 · Mixkit https://mixkit.co (Video 48953) · Mixkit Stock Video Free License
 
-KI-Symbolbilder (Nano Banana Pro über Magnific, im Auftrag des Kanals erzeugt, im Video als KI gekennzeichnet):
+KI-Illustrationen (Nano Banana Pro über Magnific, im Auftrag des Kanals erzeugt, im Bild als KI-Illustration markiert):
 n29/ki_stollen.jpg
 bilanz1/ki_schrankwand.jpg
 n26/ki_briefmarken.jpg
