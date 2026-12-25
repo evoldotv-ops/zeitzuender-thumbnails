@@ -1,5 +1,5 @@
 BILDNACHWEIS Zeitzünder F80 „Urlaub in der DDR der 80er: 30 Dinge, die heute undenkbar wären“
-158 Fotos aus Wikimedia Commons, 103 zeitneutrale Filmaufnahmen (im Bild als Symbolbild markiert), 30 mit KI nachgestellte Szenen (keine historischen Aufnahmen, im Bild als KI-Illustration markiert), 23 eigene Karten und Grafiken.
+176 Fotos aus Wikimedia Commons, 14 echte Filmaufnahmen aus den Jahren 1992 und 1994 und eine von 2024 (im Bild mit Ort und Jahr), 70 zeitneutrale Filmaufnahmen (im Bild als Symbolbild markiert), 30 mit KI nachgestellte Szenen (keine historischen Aufnahmen, im Bild als KI-Illustration markiert), 23 eigene Karten und Grafiken.
 
 FOTOS (Datei auf Wikimedia Commons · Urheber · Lizenz · Lizenztext)
 File:Bundesarchiv Bild 183-T0603-0015, Warnemünde, Hochbetrieb am Strand.jpg · Jürgen Sindermann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
@@ -160,111 +160,115 @@ File:Fotothek df n-08 0000228.jpg · Eugen Nosko · CC BY-SA 3.0 de · https://c
 File:Fotothek df n-08 0000233.jpg · Eugen Nosko · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
 File:Bundesarchiv Bild 183-W0726-015, Warnemünde, Urlauber in Strandkörben.jpg · Jürgen Sindermann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
 File:Bundesarchiv Bild 183-Z0513-019, Warnemünde, Badende bei kühlem Wetter.jpg · Schindler · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:FDGB Heim, Oberbärenburg DDR 13 November 1989.jpg · Felix O · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+File:FDGB road sign, Harz , DDR May 1990. (3642864188).jpg · Sludge G · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+File:Bundesarchiv Bild 183-1989-1031-018, Güstrow, Möbelfabrik, Polsterei, Stoffzuschnitt.jpg · Wolfried Paetzold · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:Bundesarchiv Bild 183-Z0217-004, Thalheim, Besuch im Betrieb.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:Haus des Gastes Vogelsgrün (ehem. Kinderkurheim).jpg · Aagnverglaser · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+File:Kühlungsborn, Strandstraße 49 -- 2024 -- 1960.jpg · Dietmar Rabich · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+File:Zavazadlova pruvodka CSD Praha stred 1985.jpg · ČSD - Czechoslovak State Railways · Public domain · gemeinfrei
+File:Bundesarchiv Bild 183-1989-1110-022, Berlin, Marchlewskistraße, Passerteilung.jpg · Bernd Settnik · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:Bundesarchiv Bild 183-1989-1110-032, Dresden-Ost, Visaerteilung.jpg · Ulrich Haessler · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:Bundesarchiv Bild 183-1989-1130-020, Bez. Erfurt, vom Zoll beschlagnahmtes DDR-Geld.jpg · Hirndorf, Heinz · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:LignanoBeach1.JPG · Nem80 · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+File:Bundesarchiv Bild 183-1985-0105-005, Rostock, Hafen, Winter.jpg · Jürgen Sindermann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:Bundesarchiv Bild 183-1985-1022-041, Riga, MS "Arkona", Ankunft.jpg · Hubert Link · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:1-DM-Münze v. u. r. (2023-05-16 Sp 2).JPG · Lothar Spurzem · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+File:Münze 5 DM Immanuel Kant Revers.png · Dagmar Hollmann, modified by Antonsusi · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+File:Lakótelep az M7-es autópálya felől nézve. Fortepan 24983.jpg · FOTO:Fortepan — ID 24983: Adományozó/Donor: Lechner Nonprofit Kft. Dokumentációs Központ. archive copy at the Wayback Machine · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+File:Rondo Kaffeepackung.jpg · Stefan Kühn · CC0 · https://creativecommons.org/publicdomain/zero/1.0/
+File:Bundesarchiv Bild 183-1990-0425-023, Berlin, DDR-Staatsbank, Tresor-Räumung.jpg · Thomas Lehmann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
 
-FILMAUFNAHMEN (Datei · Inhalt · Urheber · Lizenz · Quelle)
-fg_hook_02_view_of_the_rail · View of  the rail tracks from the train. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/25132/25132-1080.mp4
+ECHTE FILMAUFNAHMEN AUS DEN JAHREN 1992 UND 1994 (Zeit im Film · Ort und Jahr · Titel · Urheber · Ausschnitt · Lizenz · Quelle; Bild auf 4:3 mit weichem Rand gesetzt und leicht aufbereitet)
+0:12 · Kühlungsborn, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 24:42 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+0:50 · Kühlungsborn, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 22:38 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+1:27 · Bad Salzungen, 1994 · EX-DDR Nachlese, Besuche 1989, 1991, 1994 · Key B. Hacker, Manfred L. Schuermann · Ausschnitt ab 82:04 · CC0 · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
+1:44 · Bad Doberan, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 6:04 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+1:55 · Bad Salzungen, 1994 · EX-DDR Nachlese, Besuche 1989, 1991, 1994 · Key B. Hacker, Manfred L. Schuermann · Ausschnitt ab 82:32 · CC0 · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
+3:12 · Bäderbahn Molli, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 27:59 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+3:39 · Bad Doberan, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 0:52 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+5:46 · Heiligendamm, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 29:31 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+5:57 · Heiligendamm, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 29:36 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+11:21 · Heiligendamm, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 29:53 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+13:12 · Bad Doberan, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 41:03 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+18:49 · Heiligenstadt, 1994 · EX-DDR Nachlese, Besuche 1989, 1991, 1994 · Key B. Hacker, Manfred L. Schuermann · Ausschnitt ab 56:46 · CC0 · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
+28:42 · Bei Geisleden, 1994 · EX-DDR Nachlese, Besuche 1989, 1991, 1994 · Key B. Hacker, Manfred L. Schuermann · Ausschnitt ab 57:04 · CC0 · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994
+32:01 · Kühlungsborn, Sommer 1992 · Molli railway 1992.webm · VideoFolke · Ausschnitt ab 23:01 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Molli_railway_1992.webm
+
+FILMAUFNAHME VON HEUTE
+24:44 · Hafen Rostock, 2024 · Rostock Hafeneinfahrt lub 2024-04-06.webm · Lukas Beck · Ausschnitt ab 0:44 · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Rostock_Hafeneinfahrt_lub_2024-04-06.webm
+
+ZEITNEUTRALE FILMAUFNAHMEN (Datei · Inhalt · Urheber · Lizenz · Quelle)
 fg_hook_05_footsteps_on_beach · footsteps on beach · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/11355870/
-fg_hook_01_lonely_beach_shore · Lonely beach shore. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/1931/1931-1080.mp4
-fg_hook_06_aerial_view_of_huge · Aerial view of huge ocean waves crashing on shore. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/48527/48527-1080.mp4
+fg_hook_01_lonely_beach_shore · Lonely beach shore. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/1931/1931-1080.mp4
 fg_hook_04_waves_washing_footprints · waves washing footprints · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/4359815/
-fg_n30_01_person_handwriting_a_letter · Person handwriting a letter. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/49557/49557-1080.mp4
-fg_n30_03_hands_typing_on_an · Hands typing on an old typewriter. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/47169/47169-1080.mp4
-fg_n30_02_dusty_keys_from_an · Dusty keys from an old typewriter. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/47170/47170-1080.mp4
-fg_n29_02_heavy_rain_from_an · Heavy rain from an open window. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/28085/28085-1080.mp4
 fg_n29_03_wind_blowing_curtain · wind blowing curtain · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/854116/
-fg_n29_01_view_of_a_window · View of a window with a curtain. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/3977/3977-1080.mp4
-fg_n28_01_old_steam_train_approaching · Old steam train approaching. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/15994/15994-1080.mp4
+fg_n29_01_view_of_a_window · View of a window with a curtain. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/3977/3977-1080.mp4
 fg_n28_04_train_window_farmland · train window farmland · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/9175018/
-fg_n28_02_passenger_train_passing_by · Passenger train passing by slowly. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/28181/28181-1080.mp4
-fg_n27_03_sunset_from_a_peaceful · Sunset from a peaceful beach. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/44496/44496-1080.mp4
-fg_n27_01_sunset_in_the_open · Sunset in the open sea from the top of a beach. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/38948/38948-1080.mp4
-fg_n26_01_sea_shell_on_the · Sea shell on the beach. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/17715/17715-1080.mp4
+fg_n27_03_sunset_from_a_peaceful · Sunset from a peaceful beach. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/44496/44496-1080.mp4
+fg_n27_01_sunset_in_the_open · Sunset in the open sea from the top of a beach. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/38948/38948-1080.mp4
 fg_n26_04_digging_scoop · digging scoop · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/5479433/
 fg_n26_05_sea_shells_sand · sea shells sand · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/1720220/
-fg_n26_02_variety_of_sea_shells · Variety of sea shells on a table. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/48332/48332-1080.mp4
 fg_n25_04_waves_crashing_shore_overcast · waves crashing shore overcast · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/855987/
-fg_n25_02_waves_of_the_sea · Waves of the sea arriving at a beach. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/44482/44482-1080.mp4
-fg_n24_04_cup_full_of_coffee · Cup full of coffee. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/209/209-1080.mp4
-fg_n24_01_filling_a_white_cup · Filling a white cup of coffee . · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/236/236-1080.mp4
-fg_n24_02_demonstration_video_of_a · Demonstration video of a steaming cup of coffee. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/43935/43935-1080.mp4
-fg_n23_05_old_brick_shed_in · Old brick shed in a forest. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/2514/2514-1080.mp4
-fg_n23_01_the_camera_slowly_slides · The camera slowly slides into the tranquil forest on a sunny day. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/50847/50847-1080.mp4
-fg_n23_02_sunset_from_a_pine · Sunset from a pine forest. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/3394/3394-1080.mp4
-fg_n22_01_clothes_drying_outside · Clothes drying outside. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/29445/29445-1080.mp4
+fg_n25_02_waves_of_the_sea · Waves of the sea arriving at a beach. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/44482/44482-1080.mp4
+fg_n24_04_cup_full_of_coffee · Cup full of coffee. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/209/209-1080.mp4
+fg_n24_01_filling_a_white_cup · Filling a white cup of coffee . · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/236/236-1080.mp4
+fg_n24_02_demonstration_video_of_a · Demonstration video of a steaming cup of coffee. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/43935/43935-1080.mp4
+fg_n23_05_old_brick_shed_in · Old brick shed in a forest. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/2514/2514-1080.mp4
+fg_n23_01_the_camera_slowly_slides · The camera slowly slides into the tranquil forest on a sunny day. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/50847/50847-1080.mp4
+fg_n23_02_sunset_from_a_pine · Sunset from a pine forest. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/3394/3394-1080.mp4
 fg_n22_03_laundry_line_sky · laundry line sky · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/10565829/
-fg_n21_01_unrolling_an_old_paper · Unrolling an old paper tied with string. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/34154/34154-1080.mp4
-fg_n21_02_inside_an_old_library · Inside an old library. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/24632/24632-1080.mp4
 fg_bilanz1_01_mechanism_of_a_projector · mechanism of a projector · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/856593/
-fg_bilanz1_04_movie_tape · Movie tape. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/2860/2860-1080.mp4
+fg_bilanz1_04_movie_tape · Movie tape. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/2860/2860-1080.mp4
 fg_bilanz1_02_reel_to_reel_tape · reel to reel tape spinning · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/855907/
-fg_bilanz1_03_turning_on_a_vintage · Turning on a vintage film projector. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/28421/28421-1080.mp4
-fg_n20_02_gloomy_forest_full_of · Gloomy forest full of trees during a rainy afternoon. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/22729/22729-1080.mp4
-fg_n20_03_cold_and_foggy_forest · Cold and foggy forest landscape view. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/47655/47655-1080.mp4
+fg_n20_02_gloomy_forest_full_of · Gloomy forest full of trees during a rainy afternoon. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/22729/22729-1080.mp4
 fg_n20_04_stone_fountain_water · stone fountain water · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/854938/
-fg_n19_03_tracking_a_man_through · Tracking a man through the forest. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/87/87-1080.mp4
-fg_n19_02_man_walking_through_forest · Man walking through forest. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/86/86-1080.mp4
-fg_n19_01_explorer_walking_in_a · Explorer walking in a green meadow. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/14745/14745-1080.mp4
+fg_n19_03_tracking_a_man_through · Tracking a man through the forest. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/87/87-1080.mp4
+fg_n19_02_man_walking_through_forest · Man walking through forest. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/86/86-1080.mp4
 fg_n19_04_backpacker_autumn_forest_back · backpacker autumn forest back · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/4957755/
-fg_n18_04_opening_a_map_on · Opening a map on a table. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/21627/21627-1080.mp4
+fg_n18_04_opening_a_map_on · Opening a map on a table. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/21627/21627-1080.mp4
 fg_n18_03_magnifying_world_map · magnifying world map · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/7431747/
 fg_n17_07_old_book_pages · old book pages · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/13617608/
-fg_n17_01_man_tries_to_open · Man tries to open a padlocked wooden door. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/35896/35896-1080.mp4
 fg_n17_03_key_on_hand · key on hand · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/7578842/
-fg_n16_06_architect_drawing_lines_on · Architect drawing lines on a document. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/24538/24538-1080.mp4
 fg_n16_04_stamping_on_cardboard · stamping on cardboard · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/6424125/
-fg_n16_01_person_hands_typing_on · Person hands typing on typewriter. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/14509/14509-1080.mp4
-fg_n15_07_frustrated_lady_struggles_to · Frustrated lady struggles to zip a suitcase shut. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/45510/45510-1080.mp4
 fg_n15_04_fountain_pen_writing · fountain pen writing · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/9388054/
 fg_bilanz2_01_vintage_photos · vintage photos · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/7545824/
 fg_bilanz2_02_old_photos · old photos · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/4230107/
-fg_n14_01_pouring_red_wine_from · Pouring red wine from a bottle, very close view. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/22734/22734-1080.mp4
+fg_n14_01_pouring_red_wine_from · Pouring red wine from a bottle, very close view. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/22734/22734-1080.mp4
 fg_n14_02_waves_rocky_shore · waves rocky shore · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/6323172/
 fg_n14_03_waves_cliffs · waves cliffs · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/3560205/
-fg_n13_04_campfire_in_the_dark · Campfire in the dark. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/9258/9258-1080.mp4
-fg_n13_01_campfire_burning_wood_logs · Campfire burning wood logs in the dark. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/22730/22730-1080.mp4
-fg_n13_03_kettle_warming_up_on · Kettle warming up on the campfire. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/2778/2778-1080.mp4
+fg_n13_01_campfire_burning_wood_logs · Campfire burning wood logs in the dark. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/22730/22730-1080.mp4
+fg_n13_03_kettle_warming_up_on · Kettle warming up on the campfire. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/2778/2778-1080.mp4
 fg_n12_05_purple_grapes · purple grapes · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/5610290/
-fg_n12_06_rinsing_strawberries_apples_and · Rinsing strawberries, apples and grapes holding hands. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/10434/10434-1080.mp4
+fg_n12_06_rinsing_strawberries_apples_and · Rinsing strawberries, apples and grapes holding hands. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/10434/10434-1080.mp4
 fg_n12_04_grape_vineyard · grape vineyard · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/853754/
-fg_n11_01_traveling_on_an_empty · Traveling on an empty road covered in trees. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/4852/4852-1080.mp4
+fg_n11_01_traveling_on_an_empty · Traveling on an empty road covered in trees. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/4852/4852-1080.mp4
 fg_n11_03_tatra_forest_peaks · tatra forest peaks · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/19781682/
-fg_n11_02_landscape_of_a_mountain · Landscape of a mountain range. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/4366/4366-1080.mp4
-fg_bilanz3_05_a_young_man_adjust · A young man adjust the lens of an old film camera . · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/49646/49646-1080.mp4
-fg_bilanz3_06_old_film_projector_working · Old film projector working. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/28422/28422-1080.mp4
+fg_n11_02_landscape_of_a_mountain · Landscape of a mountain range. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/4366/4366-1080.mp4
+fg_bilanz3_05_a_young_man_adjust · A young man adjust the lens of an old film camera . · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/49646/49646-1080.mp4
 fg_n10_03_compass_close_up · compass close up · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/1793508/
-fg_n10_02_earth_globe_rotating_on · Earth globe rotating on a dark background. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/21617/21617-1080.mp4
+fg_n10_02_earth_globe_rotating_on · Earth globe rotating on a dark background. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/21617/21617-1080.mp4
 fg_n10_04_spinning_vintage_globe · spinning vintage globe · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/30550543/
-fg_n10_05_small_compass_on_top · Small compass on top of a big mushroom in nature. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/35919/35919-1080.mp4
-fg_n10_01_hand_turning_a_luminous · Hand turning a luminous earth globe in the dark. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/21607/21607-1080.mp4
-fg_n09_02_snow_covering_a_pine · Snow covering a pine tree leaves. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/3320/3320-1080.mp4
-fg_n09_04_snowing_in_a_foggy · Snowing in a foggy forest, slow motion. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/35040/35040-1080.mp4
+fg_n10_01_hand_turning_a_luminous · Hand turning a luminous earth globe in the dark. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/21607/21607-1080.mp4
+fg_n09_02_snow_covering_a_pine · Snow covering a pine tree leaves. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/3320/3320-1080.mp4
 fg_n08_02_ship_wake_ocean · ship wake ocean · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/12303685/
-fg_n08_04_seagull_glides_through_the · Seagull glides through the blue sky. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/45246/45246-1080.mp4
-fg_n08_01_seagulls_following_a_passenger · Seagulls following a passenger ship. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/27368/27368-1080.mp4
-fg_n07_01_wooden_sailboat_floating_on · Wooden sailboat floating on a lake. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/4697/4697-1080.mp4
+fg_n07_01_wooden_sailboat_floating_on · Wooden sailboat floating on a lake. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/4697/4697-1080.mp4
 fg_n07_02_reed_swaying_water · reed swaying water · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/14077338/
 fg_n07_03_sailboat_sunset · sailboat sunset · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/852286/
-fg_n07_04_flying_low_over_a · Flying low over a large river in nature. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/43609/43609-1080.mp4
-fg_n06_08_gold_coins_on_a · Gold coins on a table. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/22168/22168-1080.mp4
-fg_n06_07_rows_of_shining_golden · Rows of shining golden coins . · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/47008/47008-1080.mp4
-fg_n05_07_gray_haired_old_man · Gray haired old man counting a few coins. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/33358/33358-1080.mp4
-fg_n05_02_spinning_coin_on_a · Spinning coin on a reflective surface. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/31100/31100-1080.mp4
+fg_n07_04_flying_low_over_a · Flying low over a large river in nature. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/43609/43609-1080.mp4
 fg_n05_03_coins_close_up · coins close up · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/5253412/
-fg_n05_06_man_checking_his_empty · Man checking his empty wallet without money. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/34180/34180-1080.mp4
-fg_n04_01_hands_splitting_a_croissant · Hands splitting a croissant in half. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/3082/3082-1080.mp4
-fg_n04_02_cracking_eggs_in_a · Cracking eggs in a bowl. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/43011/43011-1080.mp4
-fg_n03_03_little_rocky_river_in · Little rocky river in the woods. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/18162/18162-1080.mp4
-fg_n03_02_path_in_the_middle · Path in the middle of a forest, surrounded by many trees. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/41573/41573-1080.mp4
-fg_n03_01_mountainous_area_in_the · Mountainous area in the Alps. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/4132/4132-1080.mp4
-fg_n03_04_sunrise_from_a_large · Sunrise from a large forest on a cloudy day. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/28335/28335-1080.mp4
-fg_n02_04_icy_winter_water_from · Icy winter water from a river in a forest, closeup. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/1612/1612-1080.mp4
+fg_n04_01_hands_splitting_a_croissant · Hands splitting a croissant in half. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/3082/3082-1080.mp4
+fg_n04_02_cracking_eggs_in_a · Cracking eggs in a bowl. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/43011/43011-1080.mp4
+fg_n03_02_path_in_the_middle · Path in the middle of a forest, surrounded by many trees. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/41573/41573-1080.mp4
+fg_n03_01_mountainous_area_in_the · Mountainous area in the Alps. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/4132/4132-1080.mp4
+fg_n03_04_sunrise_from_a_large · Sunrise from a large forest on a cloudy day. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/28335/28335-1080.mp4
+fg_n02_04_icy_winter_water_from · Icy winter water from a river in a forest, closeup. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/1612/1612-1080.mp4
 fg_n02_02_barbed_wire_fence · barbed wire fence · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/5988813/
 fg_n02_03_barbed_wire_forest · barbed wire forest · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/12251769/
-fg_n02_01_shed_in_the_forest · Shed in the forest closed with a padlock. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/2501/2501-1080.mp4
+fg_n02_01_shed_in_the_forest · Shed in the forest closed with a padlock. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/2501/2501-1080.mp4
 fg_n01_02_letter_into_envelope · letter into envelope · Pexels-Nutzer (siehe Seite) · Pexels License (frei, ohne Nennung) · https://www.pexels.com/video/6851677/
-fg_schluss_01_red_sunset_over_the · Red sunset over the ocean. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/15169/15169-1080.mp4
-fg_schluss_02_defocused_view_of_the · Defocused view of the sunset reflection in the sea. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/34363/34363-1080.mp4
-fg_schluss_03_sunset_in_an_aerial · Sunset in an aerial shot over the sea. · Mixkit · Mixkit Free License (frei, ohne Nennung) · https://assets.mixkit.co/videos/44373/44373-1080.mp4
+fg_schluss_02_defocused_view_of_the · Defocused view of the sunset reflection in the sea. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/34363/34363-1080.mp4
+fg_schluss_03_sunset_in_an_aerial · Sunset in an aerial shot over the sea. · Mixkit · Mixkit Stock Video Free License · https://assets.mixkit.co/videos/44373/44373-1080.mp4
 
 KI-SZENEN (Nano Banana Pro über Magnific, im Auftrag des Kanals erzeugt; Vorschaubild ebenso)
 ki_n26_k1.png
