@@ -1,5 +1,5 @@
 BILDNACHWEIS Zeitzünder F84 „Karl-Marx-Stadt in den 80ern: 20 Dinge, die uns heute fehlen“
-159 Fotos aus Wikimedia Commons (u. a. Bundesarchiv), 12 Bewegtbild-Clips von Mixkit (als Symbolbild). Keine KI-Bilder.
+180 Fotos aus Wikimedia Commons (u. a. Bundesarchiv), 3 Bewegtbild-Clips von Mixkit (als Symbolbild). Keine KI-Bilder.
 Format: Datei auf Wikimedia Commons · Urheber · Lizenz · Lizenztext
 
 File:Bundesarchiv Bild 183-1983-1109-001, Chemnitz, Hallenbad.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
@@ -161,20 +161,32 @@ File:Bundesarchiv Bild 183-P1030-0001, Karl-Marx-Stadt, Dienstleistungskombinat.
 File:Bundesarchiv Bild 183-G0717-0012-001, Chemnitz, "Rosenhof".jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-L0724-0308, Chemnitz, "Planschbecken".jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Roter Turm (Chemnitz) (4).jpg · Aagnverglaser · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Bundesarchiv Bild 183-D0623-0006-001, Chemnitz, "Rosenhof", Rathaus.jpg · Friedrich Gahlbeck · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1965
+File:Chemnitz Rosenhof 1991 P1180974.jpg · Robert Hösle · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 1991
+File:Bundesarchiv Bild 183-N0706-0004, Chemnitz, Café.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1974
+File:Bundesarchiv Bild 183-P0719-0010, Chemnitz, Café.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1975
+File:Bundesarchiv Bild 183-1989-0929-035, Siegfried Lorenz in Werkzeugmaschinenkombinat Karl-Marx-Stadt.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1989
+File:Bundesarchiv Bild 183-1985-0311-106, Leipzig, Frühjahrsmesse, Werkzeugmaschinenbau.jpg · Peer Grimm · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1985
+File:Wetterschacht 208 (Bad Schlema) (1).jpg · Aagnverglaser · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Aufnahme 2019
+File:Bundesarchiv Bild 183-15364-0011, Chemnitz, Kulturpalast, Springbrunnen.jpg · Seidel · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1952
+File:Bundesarchiv Bild 183-50115-0001, Bergarbeiter mit Bohrmaschine.jpg · Schlegel · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1957
+File:Bundesarchiv Bild 183-1990-0907-020, Schmirchau, Wismut, Protest gegen Schließung.jpg · Jan Peter Kasper · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1990
+File:Bundesarchiv Bild 183-1990-1025-026, Culmitzsch, Halde der Wismut, Uranerzaufbereitung.jpg · Jan Peter Kasper · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1990
+File:Impression aus dem Wildgatter Oberrabenstein.jpg · KlemmEric · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Aufnahme 2013
+File:Cervus elaphus LC0266.jpg · Jörg Hempel · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 2011
+File:Bundesarchiv Bild 183-1982-1101-011, Oberrabenstein, Wildpark.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1982
+File:Ovis orientalis LC0267.jpg · Jörg Hempel · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 2011
+File:Parkeisenbahn, Chemnitz, Juni 1993 (4065118825).jpg · Sludge G · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Aufnahme 1993
+File:PEC Lok 6001.jpg · Ollivius · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/ · Aufnahme 2004
+File:Dieselzug im Bahnhof Küchwaldwiese (Parkeisenbahn Chemnitz) (1).jpg · Aagnverglaser · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Aufnahme 2020
+File:Bundesarchiv Bild 183-73271-0001, Karl-Marx-Stadt, II. FDGB-Arbeiterfestspiele, Bau Freilichtbühne.jpg · Friedrich Gahlbeck · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1960
+File:Bundesarchiv Bild 183-73766-0004, Karl-Marx-Stadt, II. FDGB-Arbeiterfestspiele, Eröffnung.jpg · Quaschinsky, Hans-Günter; Schneider · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1960
+File:Küchwaldpark Chemnitz. Bild 49.JPG · (dwt). · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 2015
 
 Bewegtbild (als Symbolbild verwendet; Datei im Schnitt · Urheber · Lizenz · Quelle):
-n19/fg_rose_busch.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/17821/
-n19/fg_rosen_nah.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/33845/
-n12/fg_zahnraeder.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/12342/
 n11/fg_schreibmaschine.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/18288/
-n09/fg_hirsche_wald.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/10997/
-n09/fg_hirsch_lichtung.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8256/
-n08/fg_dampfzug.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/15994/
-n07/fg_projektor.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/28422/
 n05/fg_brunnen_garten.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/2674/
 schluss/fg_paar_bank.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4738/
-n10/fg_bergmann.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/26455/
-n10/fg_stollen.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/9758/
 
 Vorschaubild: Bundesarchiv, Bild 183-U0530-0019, CC BY-SA 3.0 de; Variante B: Bundesarchiv, Bild 183-1989-0623-015, CC BY-SA 3.0 de.
 Zahlenkarten: eigene Grafik, Werte und Quellen siehe F84_Quellen.txt.
