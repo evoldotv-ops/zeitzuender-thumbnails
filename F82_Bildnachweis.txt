@@ -1,5 +1,5 @@
 BILDNACHWEIS Zeitzünder F82 „Trabant und Autofahren in der DDR der 80er: 30 Dinge, die heute undenkbar wären“
-127 Fotos aus Wikimedia Commons (u. a. Bundesarchiv), 75 Bewegtbild-Clips (Pexels, Pixabay, Mixkit, Wikimedia Commons), 29 KI-Illustrationen im Video und 2 im Vorschaubild (keine historischen Aufnahmen).
+140 Fotos aus Wikimedia Commons (u. a. Bundesarchiv), 69 Bewegtbild-Clips (Pexels, Pixabay, Mixkit, Wikimedia Commons, archive.org), 29 KI-Illustrationen im Video und 2 im Vorschaubild (keine historischen Aufnahmen).
 Format: Datei auf Wikimedia Commons · Urheber · Lizenz · Lizenztext
 
 File:Bundesarchiv Bild 183-1987-1207-027, Dresden, Straßenbahn, Winter.jpg · Ulrich Haessler · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
@@ -129,6 +129,20 @@ File:0527 1989 WERNIGERODE (augustus) (14306722652).jpg · Aad van der Drift · 
 File:1980050301 Volkshauskreuzung und margonwerbung 1980.jpg · VSchagow · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
 File:Benzinkanister 5 Liter.jpg · Alutal · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
 File:Flohmarktangebote 123.jpg · 70chary · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+File:Bundesarchiv Bild 183-J0603-0600-001, Rostock, Überseehafen, Wartburgs warten auf Verladung.jpg · Katscherowski (verehel. Stark), · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1970
+File:Bundesarchiv Bild 183-M0806-0011, Eisenach, Automobilwerk, Getriebeprüfstand.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1973
+File:Bundesarchiv B 145 Bild-F088953-0003, Haldensleben, IFA-Vertriebsladen.jpg · Joachim F. Thurn · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1991 · Kennzeichen unkenntlich gemacht, Ausschnitt
+File:100 marks of the GDR in the original roll; 50 pieces each 2 marks;.jpg · Lupus in Saxonia · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 2024
+File:Griefstedt 1988-07-24 20.jpg · Michael Köhler · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Aufnahme 1988 · Kennzeichen unkenntlich gemacht, Ausschnitt
+File:Bundesarchiv Bild 183-U1030-0003, Drehmaschinenwerk Leipzig, Meisterbereich "Alfred Frank".jpg · Wolfgang Kluge · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1979
+File:Hausberg Pirna 1984.jpg · VSchagow · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 1984 · Kennzeichen unkenntlich gemacht, Ausschnitt
+File:PKW-Bestellschein DDR, Rückseite.jpg · AndreasUndIch · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 2021, Scan
+File:Bestellschein PKW (2a).jpg · Dentina54 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 2021, Scan
+File:PKW-Bestellschein DDR, Vorderseite.jpg · AndreasUndIch · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 2021, Scan · persönliche Angaben unkenntlich gemacht, Ausschnitt
+File:DDR Kleingeld.JPG · Vwpolonia75 · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Aufnahme 2009
+File:Bundesarchiv Bild 183-P0619-306, Trabant 601.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1975 · Kennzeichen unkenntlich gemacht, Ausschnitt
+File:Bundesarchiv Bild 183-1990-1023-015, Trabant zur Wendezeit.jpg · Hirschberger, Ralph · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1990
+Film „EX-DDR Nachlese“ (Besuche 1989, 1991, 1994) · Key B. Hacker, Manfred L. Schuermann · CC0 1.0 · https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 · gezeigte Stellen von 1991 und 1994
 
 Bewegtbild (als Symbolbild verwendet; Datei im Schnitt · Urheber · Lizenz · Quelle):
 hook/fg_trabbi_kolonne.mp4 · C.Suthorn · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Trabbi.webm
@@ -166,46 +180,39 @@ n19/fg_zapfsaeulen_reihe.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (fr
 n05/fg_registrierkasse.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/10375038/
 n05/fg_muenzen_zaehlen_tisch.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/8869789/
 n06/fg_bleistift_rechnen.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/853819/
-n06/fg_handschrift_brief.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/person-handwriting-a-letter-49557/
 n06/fg_schreiben_schreibtisch.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6980530/
-n07/fg_alter_mann_muenzen.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/gray-haired-old-man-counting-a-few-coins-33358/
 n02/fg_handschlag_buero.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/7841668/
 n02/fg_handschlag_nah.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/8426053/
-n02/fg_schluessel_uebergabe.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/handshake-of-two-men-in-a-car-purchase-34138/
 n02/fg_altauto_wiese.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/40288852/
 n02/fg_scheinwerfer_alt.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/31220532/
 n16/fg_muenzen_makro.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/5651766/
 n16/fg_stift_umschlag.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/7308166/
-n16/fg_muenzen_abzaehlen.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/hands-of-a-man-counting-coins-close-up-view-18263/
+n16/fg_muenzen_abzaehlen.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/hands-of-a-man-counting-coins-close-up-view-18263/
 n16/fg_stift_akten.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/30117913/
-n03/fg_kerzen_wachs.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/wax-dripping-down-birthday-candles-before-being-blown-out-48643/
-n03/fg_kerzen_kuchen.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/cake-with-burning-candles-in-the-dark-5109/
+n03/fg_kerzen_kuchen.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/cake-with-burning-candles-in-the-dark-5109/
 n03/fg_fueller_schreibt.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/9388054/
 n03/fg_brief_fueller.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6918039/
 n03/fg_schreibmaschine_tippen.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6037663/
 n08/fg_erika_schreibmaschine.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6825970/
 n08/fg_akten_karton.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/8371852/
-n08/fg_arzt_rezept.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/doctor-writing-a-prescription-17475/
 n08/fg_alte_akten.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/30117908/
 n01/fg_uhrzeiger.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/9160920/
 n01/fg_sanduhr.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6634798/
-n01/fg_analoguhr.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/black-analog-clock-in-a-very-close-shot-28893/
+n01/fg_analoguhr.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/black-analog-clock-in-a-very-close-shot-28893/
 n01/fg_brief_umschlag.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6918505/
 n04/fg_farbfaecher.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6474262/
 n04/fg_farbmuster.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/4973185/
 n04/fg_seiten_blaettern.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6143905/
-n04/fg_schluessel_tuer.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/opening-a-door-with-a-hanging-key-21812/
-n25/fg_oel_einfuellen.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/mechanic-pouring-oil-into-an-engine-41937/
+n25/fg_oel_einfuellen.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/mechanic-pouring-oil-into-an-engine-41937/
 n22/fg_waldweg_fahrt.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/10503809/
-n22/fg_landstrasse_baeume.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/traveling-on-an-empty-road-covered-in-trees-4852/
+n22/fg_landstrasse_baeume.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/traveling-on-an-empty-road-covered-in-trees-4852/
 n22/fg_feldweg_fahrt.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/11791710/
-n22/fg_waldkurve.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/driving-through-a-forest-on-a-bendy-road-45312/
 n22/fg_zeiger_steigt.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/4941365/
 hook/fg_abendweg_sonne.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/10503809/
 hook/fg_strasse_drohne.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/3584703/
-schluss/fg_regen_scheibe.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/window-on-a-rainy-day-2846/
+schluss/fg_regen_scheibe.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/window-on-a-rainy-day-2846/
 schluss/fg_laterne_nacht.mp4 · Pexels-Nutzer (siehe Seite) · Pexels-Lizenz (frei, kein Namensnennungszwang) · https://www.pexels.com/video/6029490/
-schluss/fg_daemmerung_strasse.mp4 · Mixkit · Mixkit Free License (frei, kein Namensnennungszwang) · https://mixkit.co/free-stock-video/traveling-on-a-nature-road-at-dusk-41575/
+schluss/fg_daemmerung_strasse.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/traveling-on-a-nature-road-at-dusk-41575/
 
 KI-Illustrationen (Nano Banana Pro über Magnific, im Auftrag des Kanals erzeugt, im ORWO-Look; keine historischen Aufnahmen):
 hook/ki_k01_winter_dorf.jpg · Trabant im verschneiten Erzgebirgsdorf, Mann kratzt Scheibe (KI-Szene)
