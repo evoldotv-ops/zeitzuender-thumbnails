@@ -1,5 +1,5 @@
 BILDNACHWEIS Zeitzünder F83 „SERO, Subbotnik, Schulspeisung: 20 DDR-Dinge, die uns heute fehlen“
-162 Fotos aus Wikimedia Commons (u. a. Bundesarchiv), 12 Bewegtbild-Clips von Mixkit (als Symbolbild). Keine KI-Bilder.
+180 Fotos aus Wikimedia Commons (u. a. Bundesarchiv), 5 Bewegtbild-Clips von Mixkit (als Symbolbild). Keine KI-Bilder.
 Format: Datei auf Wikimedia Commons · Urheber · Lizenz · Lizenztext
 
 File:DDR, sonstige, SERO Aufkleberbogen mit Maskotchen 'EMMY', IMGP1972.jpg · Radler22 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
@@ -36,7 +36,7 @@ File:Bundesarchiv Bild 183-1985-1217-021, Rostock, Marita Koch beim Abwaschen.jp
 File:DDR, Essenmarken, FDGB Feriendienst - Objekt Wernigerode, 1981, 02 - Rückseite, IGP3168.jpg · Radler22 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
 File:DDR Museum Zeitreise Radebeul Küche.jpg · Stefan Kühn · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
 File:Bundesarchiv Bild 183-1990-0209-017, Leipzig, Demonstration von Schülern und Lehrern.jpg · Friedrich Gahlbeck · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
-File:Bundesarchiv Bild 183-1987-0609-302, Köritz, Duschraum des Kindergartens.jpg · Peer Grimm · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Bundesarchiv Bild 183-E1125-0029-001, Berlin, ABI-Kontrolle 16. Oberschule.jpg · Klaus Franke · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1966 · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E1125-0029-001,_Berlin,_ABI-Kontrolle_16._Oberschule.jpg
 File:Bundesarchiv Bild 183-1984-0110-020, Tettau, Blick in den Kindergarten.jpg · Rainer Weisflog · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1985-0122-018, Kassow, Spaziergang der Krippenkinder.jpg · Wolfried Paetzold · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1986-0408-003, Carmzon, Spielende Krippenkinder.jpg · Benno Bartocha · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
@@ -47,7 +47,7 @@ File:UW 280638.jpg · Unterwerk2 · CC BY-SA 4.0 · https://creativecommons.org/
 File:UW 280639.jpg · Unterwerk2 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
 File:Bundesarchiv Bild 183-1989-0710-025, LPG Merxleben, essende Kinder im Kindergarten.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1984-1031-022, Ungarische Parlamentarier in einem Kindergarten.jpg · Wolfried Paetzold · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
-File:Bundesarchiv Bild 183-1986-0620-015, Quedlinburg, Unterricht zur Säuglingspflege.jpg · Thomas Lehmann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Bundesarchiv Bild 183-76273-0001, Döcklitz, Essen im Kindergarten.jpg · Schmidt · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1960 · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-76273-0001,_D%C3%B6cklitz,_Essen_im_Kindergarten.jpg
 File:Bundesarchiv Bild 183-1988-0315-015, Quedlinburg, Unterricht für ausländische Gaststudenten.jpg · Thomas Lehmann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1983-1222-015, Pesterwitz, Chemieunterricht, Berufsschule.jpg · Ulrich Haessler · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Kantinenteller1960er.jpg · Constantin Vittoratos · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
@@ -56,7 +56,7 @@ File:Bundesarchiv Bild 183-1989-0605-015, Karl-Marx-Stadt, polytechnischer Unter
 File:Bundesarchiv Bild 183-1986-0611-010, Güstrow, Pädagogikstudentin aus Mocambique.jpg · Wolfried Paetzold · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1983-0716-502, Kinder beim Karten spielen..jpg · Krüger · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1984-0613-303, Pruchten bei Barth, Ferienlager für junge Dialysepatienten.jpg · Jürgen Sindermann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
-File:Bundesarchiv Bild 183-1984-0802-006, Marienberg, Ferienhelfer, Baumschule.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Bundesarchiv Bild 183-1986-0303-009, Friemar, Blick in die LPG-Küche.jpg · Heinz Hirndorf · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1986 · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0303-009,_Friemar,_Blick_in_die_LPG-K%C3%BCche.jpg
 File:Bundesarchiv Bild 183-1987-0306-012, Klink - Müritz, FDGB-Ferienheim "Herbert Warnke", Schwimmbad.jpg · Benno Bartocha · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1989-0702-008, Berlin, Ferienkinder-Sonderzug.jpg · Gabriele Senft · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1986-0114-010, Blick auf das Ferienheim "Ringberghaus".jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
@@ -64,7 +64,7 @@ File:Bundesarchiv Bild 183-S0106-0020, Grapzow, Kindergartenkinder im Spiel.jpg 
 File:Bundesarchiv Bild 183-Z0819-300, Hohenbrünzow, Abholen von Kinder zum Kindergarten.jpg · Benno Bartocha · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1984-0808-008, Hoyerswerda, Körperbehindertenschule.jpg · Rainer Weisflog · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1990-0718-004, Spreewald, Biosphärenreservat, Artenfeststellung.jpg · Rainer Weisflog · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
-File:Bundesarchiv Bild 183-N1217-0016, Güsten, Blick in die Kinderkrippe.jpg · Hubert Link · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Bundesarchiv Bild 183-S0714-0007, Remse, Kindergartenkinder beim Essen.jpg · Wolfgang Thieme · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1977 · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S0714-0007,_Remse,_Kindergartenkinder_beim_Essen.jpg
 File:Bundesarchiv Bild 183-1988-0218-013, Kindergarten, Kinder beim Spiel.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1986-0502-19, Kindergarten Pinnow.jpg · Wolfried Paetzold · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1984-0208-005, Berlin, Kindergarten, Kinderkrippe.jpg · Zimmermann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
@@ -125,9 +125,9 @@ File:Bundesarchiv Bild 183-1990-0712-026, Dresden, Entsorgung und Verwertung von
 File:Bundesarchiv Bild 183-1989-1220-010, Bad Lauchstädt, Gasspeicher.jpg · Rainer Weisflog · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1986-0114-006, Bad Lauchstädt, Werkhalle des KfL.jpg · Thomas Lehmann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:DDR-Museum Berlin Bad mit Toilette.jpg · User:FA2010 · Public domain
-File:Bundesarchiv Bild 183-1984-0920-017, Gemeinde Großfurra, Freibad.jpg · Hirndorf, Heinz · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Bundesarchiv Bild 183-1984-0920-017, Gemeinde Großfurra, Freibad.jpg · Hirndorf, Heinz · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · beschnitten
 File:Bundesarchiv Bild 183-N0824-0002, Gräfinau-Angstedt, freiwillige Arbeiten an der POS.jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
-File:Bundesarchiv Bild 183-1986-0324-023, Motzlar, Blick in den Kindergarten.jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Bundesarchiv Bild 183-1986-0324-023, Motzlar, Blick in den Kindergarten.jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · beschnitten
 File:Bundesarchiv Bild 183-N0511-0013, Völschow, Spielplatz des Kindergartens.jpg · Benno Bartocha · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-S0207-0017, Uhlstädt, Kinder einen Spielplatz planend.jpg · Liebers, Peter · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1986-0731-300, Berlin-Hellersdorf, Familie Stegemann.jpg · Zimmermann, Peter · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
@@ -164,20 +164,31 @@ File:Bundesarchiv Bild 183-1985-0604-008, Rostock, Jugend-Biologiepraktikum.jpg 
 File:Bundesarchiv Bild 183-1985-0604-006, Rostock, Jugend-Biologiepraktikum.jpg · Jürgen Sindermann · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1985-0110-006, Schwerin, Jugendstunde im Planetarium.jpg · Wolfried Paetzold · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
 File:Bundesarchiv Bild 183-1985-0107-002, Lüssow, Tierärztin mit Schülern im Kuhstall.jpg · Wolfried Paetzold · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+File:Moscow subbotniks on 1970s 01.jpg · Главархив Москвы · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Aufnahme 1972
+File:Subbotnik on October 1967.jpg · Главархив Москвы · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Aufnahme 1967
+File:Bundesarchiv Bild 183-1982-1230-014, Gotha, Gartenstraße, Wohnblocks, Spielplatz.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1982
+File:Ruhland, Hartwigstraße, Schulgarten, Westansicht 1965, 02.jpg · Horst Bormann · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 1965
+File:Ruhland, Hartwigstraße, Schulgarten, Teilansicht (im Gewächshaus), 01.jpg · Horst Bormann · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme um 1960
+File:Ruhland, Werbung für Schulgartenprodukte bei Ausstellung Stadtfeier 1967.jpg · Horst Bormann · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Aufnahme 1967
+File:Bundesarchiv Bild 183-Z0917-005, Berlin, mobile Annahmestelle für Sekundärrohstoffe.jpg · Gabriele Senft · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1981
+File:Bundesarchiv Bild 183-1984-0404-300, Bez. Neubrandenburg, Erfassung von Sekundärrohstoffen.jpg · Benno Bartocha · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1984
+File:Bundesarchiv Bild 183-1987-0402-006, Getränkekombinat Magdeburg, Fließband, Industriearbeiterin.jpg · Uhlemann, Thomas · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1987
+File:Bundesarchiv Bild 183-P0816-0015, Berlin-Treptow, Altstoffsammlung.jpg · Koard, Peter · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1975
+File:Bundesarchiv Bild 183-L1113-0015, Arnstadt, Kaufhalle.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1972
+File:Bundesarchiv Bild 183-M0831-0028, Bautzen, Kinder mit Ranzen auf Schulweg.jpg · Hubert Link · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1973
+File:Bundesarchiv Bild 183-R0331-0301, Berlin, Prenzlauer Berg, Polytechnische Oberschule 23, Schulhof.jpg · Horst Sturm · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1976
+File:2021-08-13 Calau - Mobile Welt des Ostens 69.jpg · Stefan Kühn · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en · Aufnahme 2021
+File:Bundesarchiv Bild 183-P0303-0014, Essende Kinder.jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1975
+File:Bundesarchiv Bild 183-N0417-0015, Arnstadt, Mutter mit Kindern vor Hochhaus.jpg · Jürgen Ludwig · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1974
+File:Bundesarchiv Bild 183-M0819-0008, Berlin, Volkspark Friedrichshain, Kinderspielplatz.jpg · Hans-Joachim Spremberg · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1973
+File:Bundesarchiv Bild 183-1983-0727-003, Jüchsen, Spielplatz der Kinderkrippe.jpg · Helmut Schaar · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Aufnahme 1983 · beschnitten
 
 Bewegtbild (als Symbolbild verwendet; Datei im Schnitt · Urheber · Lizenz · Quelle):
 hook/fg_flaschen_detail.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4928/
-n19/fg_spaten_feld.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/21049/
 n18/fg_giesskanne.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/3885/
-n18/fg_pflanze_giessen.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/33570/
 n18/fg_saat.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/2851/
 n15/fg_wasser_becken.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/40109/
-n14/fg_glas_fabrik.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/21075/
 n12/fg_flasche_gruen.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/4924/
-n11/fg_milch_glas.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/8425/
-n06/fg_suppe_teller.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/22022/
-schluss/fg_fotoalbum.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/21449/
-n07/fg_milch_einschenken.mp4 · Mixkit · Mixkit Stock Video Free License · https://mixkit.co/free-stock-video/20031/
 
 Vorschaubild: Bundesarchiv, Bild 183-U0509-0017 (Foto: Thomas Lehmann), CC BY-SA 3.0 de; Variante B: Bundesarchiv, Bild 183-P1124-0029 (Foto: Helmut Schaar), CC BY-SA 3.0 de.
 Zahlenkarten: eigene Grafik, Werte und Quellen siehe F83_Quellen.txt.
