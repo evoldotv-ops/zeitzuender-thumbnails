@@ -1,0 +1,43 @@
+Geheime Orte der DDR: Was auf der Karte nur Wald war
+
+Quellen (gelesen im Dezember 2026). Aussagen daraus sind im Video sinngemäß wiedergegeben.
+
+
+- Q1 BKG, TK200 DDR (AS und AV), Dokumentation: https://sgx.geodatenzentrum.de/web_public/gdz/dokumentation/deu/tk200-ddr.pdf
+- Q2 Bundesarchiv, zum Tagungsband Unverhau (Hg.): https://www.bundesarchiv.de/publikationen/publikation/kartenverfaelschung-als-folge-uebergrosser-geheimhaltung/
+- Q3 Brunner, Eckert.Dossiers 2 (2009), S. 41 bis 57: https://repository.gei.de/server/api/core/bitstreams/761c725c-873a-45ed-9191-888a6c29e5be/content
+- Q4 Berliner Zeitung, 14.03.2001: https://www.berliner-zeitung.de/article/die-ddr-liess-topographische-landkarten-systematisch-verfaelschen-bevoelkerung-und-wirtschaft-wurden-in-die-irre-gefuehrt-landschaft-nur-fuer-den-dienstgebrauch-28434
+- Q5 ETH-Bibliothek, Blog, 27.03.2020 (nach Noack 2018): https://etheritage.ethz.ch/2020/03/27/stadtplaene-in-der-ddr/
+- Q6 Tagesspiegel, 16.11.2002: https://www.tagesspiegel.de/berlin/ddr-fluchtlinge-hatten-schlechte-karten-948427.html
+- Q7 Landesvermessung Sachsen (GeoSN), TK25 AS und AV: https://www.landesvermessung.sachsen.de/tk25-as-topographische-karte-1-25-000-ausgabe-staat-ddr-6608.html
+- Q8 GeoSN, Medieninformation 24.03.2025: https://www.medienservice.sachsen.de/medien/news/1085728/download_pdf
+- Q9 die Kirche, 28.01.2026 (Stefan Stadtherr Wolter): https://die-kirche.de/aktuelles/prora-und-die-bausoldaten/
+- Q10 Berliner Zeitung, Bausoldaten von Prora: https://www.berliner-zeitung.de/article/wie-die-ddr-bausoldaten-von-prora-zu-wegbereitern-der-friedlichen-revolution-wurden-2359879 (gleicher Autorenkreis wie Q9, nicht unabhängig) und https://denkmalprora.de/
+- Q11 Wikipedia, Prora: https://de.wikipedia.org/wiki/Prora und Dokumentationszentrum: https://www.proradok.de
+- Q12 taz, 28.02.1992: https://taz.de/!1680133
+- Q13 Wikipedia, Waldsiedlung: https://de.wikipedia.org/wiki/Waldsiedlung_(Bernau_bei_Berlin)
+- Q14 Reiseland Brandenburg, Waldsiedlung: https://www.reiseland-brandenburg.de/poi/barnimer-land/erinnerungsorte-juengerer-deutscher-geschichte/waldsiedlung-wandlitz/
+- Q15 Aufbruch 89/90, Folge 30, Ruhr-Universität Bochum und bpb: https://www.ruhr-uni-bochum.de/deutschlandforschung/PDF_Dateien/AdR_Folge_30.pdf
+- Q16 Berliner Zeitung, 23.02.1999: https://www.berliner-zeitung.de/article/wo-einst-das-sed-politbuero-wohnte-werden-jetzt-kranke-geheilt-1220194
+- Q17 Wikipedia, Neuhardenberg und Flugplatz: https://de.wikipedia.org/wiki/Neuhardenberg und https://de.wikipedia.org/wiki/Flugplatz_Neuhardenberg
+- Q18 Flugplatzmuseum Neuhardenberg: https://www.reiseland-brandenburg.de/poi/seenland-oder-spree/museen/flugplatzmuseum-neuhardenberg/
+- Q19 Luzerner Zeitung, 08.07.2016: https://www.luzernerzeitung.ch/panorama/deutschland-die-verbotene-stadt-zerfaellt-im-wald-ld.92563
+- Q20 Berliner Zeitung, 23.09.2023: https://www.berliner-zeitung.de/article/lost-places-atomwaffen-in-brandenburg-wie-die-fruehere-sowjet-garnison-vogelsang-verfaellt-388256
+- Q21 Wikipedia, Flughafen Dresden: https://de.wikipedia.org/wiki/Flughafen_Dresden
+- Q22 Wismut GmbH, Tagebau Lichtenberg: https://www.wismut.de/en/future-challenges/alls-well-that-ends-well/lichtenberg-opencast-mine
+- Q23 Wikipedia, Schmirchau: https://de.wikipedia.org/wiki/Schmirchau
+- Q24 Wismut GmbH, Umweltbericht 2004: https://wismut.de/fileadmin/user_upload/PDF/Umweltberichte/UWB2004_neu.pdf
+- Q25 Strahlentelex 616-617 (2012), S. 7 f.: https://strahlentelex.hier-im-netz.de/Stx_12_616_S07-08.pdf
+- Q26 HERE, Blog zur Mauer: https://www.here.com/learn/blog/fall-wall-missing-pieces
+- Q27 Stiftung Gedenkstätte Berlin-Hohenschönhausen, Sperrbezirk: https://www.stiftung-hsh.de/themen/geschichte-des-ortes/sperrbezirk
+- Q28 Wikipedia, Billmuthausen: https://de.wikipedia.org/wiki/Billmuthausen
+- Q29 Irish Times, 13.08.2009 (Derek Scally): https://www.irishtimes.com/news/how-to-demolish-villages-and-treat-people-as-mere-vermin-1.718135
+- Q30 Wikipedia, Brocken: https://de.wikipedia.org/wiki/Brocken
+- Q31 Wikipedia, Wünsdorf: https://de.wikipedia.org/wiki/W%C3%BCnsdorf
+- Q32 Berliner Zeitung, 19.03.2023: https://www.berliner-zeitung.de/article/325924
+- Q33 Berliner Stadtplansammlung, Topographische Karten: https://www.berliner-stadtplansammlung.de/index.php/kartenblog/topographische-karten
+- Q34 scinexx, Verzerrte Gitter und wandernde Dörfer: https://www.scinexx.de/dossierartikel/verzerrte-gitter-und-wandernde-doerfer/
+- Q35 Staatsanzeiger Baden-Württemberg, September 2026: https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/innenminister-will-kritische-infrastruktur-besser-schuetzen/
+- Q36 beck-aktuell, 20.10.2026: https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/lg-ffm-203O38825-google-maps-earth-persoenlichkeitsrecht-aufnahmen-wohngrundstueck-2026-10-20
+- Q37 Museum Berlin-Karlshorst, Sperrgebietskarte 1986: https://berlin.museum-digital.de/object/72313
+- Q38 Wikipedia, Aktion Ungeziefer: https://de.wikipedia.org/wiki/Aktion_Ungeziefer
