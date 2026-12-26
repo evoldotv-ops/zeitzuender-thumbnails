@@ -35,11 +35,11 @@ FOTO | 3:15–3:18 | Bundesarchiv Bild 183-N0401-021, Niederschmiedeberg, Kühls
 FOTO | 3:18–3:25 | 26856-Scharfenstein-1936-DKW-Werk-Brück & Sohn Kunstverlag.jpg | Brück &amp; Sohn Kunstverlag Meißen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:26856-Scharfenstein-1936-DKW-Werk-Brück_&_Sohn_Kunstverlag.jpg
 MODELL | 3:25–3:29 | eigenes 3D-Modell aus Code (auf28), Rekonstruktion
 FOTO | 3:29–3:36 | Rueckseite Foron-Kuehlschrank Pentan-Kuehlung 2022.jpg | VSchagow | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rueckseite_Foron-Kuehlschrank_Pentan-Kuehlung_2022.jpg
-FOTO | 3:36–3:40 | Bundesarchiv Bild 183-1984-0613-303, Pruchten bei Barth, Ferienlager für junge Dialysepatienten.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-0613-303,_Pruchten_bei_Barth,_Ferienlager_für_junge_Dialysepatienten.jpg
-FOTO | 3:40–3:45 | Bundesarchiv Bild 183-1982-0515-016, Berlin-Pankow, Freibad, Liegewiese.jpg | Klaus Franke | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0515-016,_Berlin-Pankow,_Freibad,_Liegewiese.jpg
+FOTO | 3:36–3:40 | VitaCola.JPG (Ausschnitt) | Illustratedjc | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:VitaCola.JPG
+FOTO | 3:40–3:45 | Wolfen KINO FILMFABRIK (1994) (52066348109).jpg | Jörg Ostheimer | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Wolfen_KINO_FILMFABRIK_(1994)_(52066348109).jpg
 GRAFIK | 3:45–3:51 | eigene Grafik (n27_betriebe), Zahlen siehe Quellen
 FOTO | 3:51–3:55 | Label Cola Meiningen.jpg | Unknown authorUnknown author | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Label_Cola_Meiningen.jpg
-FOTO | 3:55–3:59 | Bundesarchiv Bild 183-1989-0708-008, Warnemünde, Hochbetrieb am Strand.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0708-008,_Warnemünde,_Hochbetrieb_am_Strand.jpg
+FOTO | 3:55–3:59 | Bundesarchiv Bild 183-1986-0829-006, Warnemünde, "Teepott", Leuchtturm.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0829-006,_Warnemünde,_"Teepott",_Leuchtturm.jpg
 VIDEO | 3:59–4:05 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 50:38, zugeschnitten und aufgehellt
 FOTO | 4:05–4:08 | VitaCola.JPG | Illustratedjc | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:VitaCola.JPG
 FOTO | 4:08–4:13 | SM Aue (Schmalkalden) 02.jpg | Metilsteiner | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:SM_Aue_(Schmalkalden)_02.jpg
@@ -71,14 +71,14 @@ STOCK | 6:26–6:33 | heutige Aufnahme | Pexels | Pexels-Lizenz | https://www.pe
 MODELL | 6:33–6:37 | eigenes 3D-Modell aus Code (auf25), Rekonstruktion
 KI | 6:37–6:42 | KI-Illustration, nachgestellte Szene ohne echte Personen (n24_dose)
 FOTO | 6:42–6:45 | Bundesarchiv Bild 183-1988-0706-418, Junge Familie beim Camping auf der Darß.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0706-418,_Junge_Familie_beim_Camping_auf_der_Darß.jpg
-FOTO | 6:45–6:48 | Bundesarchiv Bild 183-1990-0802-408, Camping in Prerow auf der Darß.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0802-408,_Camping_in_Prerow_auf_der_Darß.jpg
+FOTO | 6:45–6:48 | DDR-Museum Gelenau, Ausstellung Küche (4).jpg | Aagnverglaser | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:DDR-Museum_Gelenau,_Ausstellung_Küche_(4).jpg
 FOTO | 6:48–6:53 | Bundesarchiv Bild 183-1987-0316-027, Warnemünde, Fischereihafen, Winter.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0316-027,_Warnemünde,_Fischereihafen,_Winter.jpg
 FOTO | 6:53–6:57 | Bundesarchiv Bild 183-1982-1211-002, Warnemünde, Fischerboote.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-1211-002,_Warnemünde,_Fischerboote.jpg
 FOTO | 6:57–7:00 | Bundesarchiv Bild 183-W0124-0010, Warnemünde, Alter Strom, Fischerboote.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0124-0010,_Warnemünde,_Alter_Strom,_Fischerboote.jpg
 FOTO | 7:00–7:04 | Bundesarchiv Bild 183-1985-0319-029, Warnemünde, Fischerboote, Winter.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0319-029,_Warnemünde,_Fischerboote,_Winter.jpg
 FOTO | 7:04–7:08 | RügenFisch Sassnitz 2019-10-29 F23.jpg | Gerd Fahrenhorst | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:RügenFisch_Sassnitz_2019-10-29_F23.jpg
-FOTO | 7:08–7:11 | Bundesarchiv Bild 183-1985-0822-416, Camping in Prerow auf dem Darß.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0822-416,_Camping_in_Prerow_auf_dem_Darß.jpg
-FOTO | 7:11–7:16 | Bundesarchiv Bild 183-1989-0828-025, Rügen, Binz, Hochbetrieb am Strand.jpg | Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0828-025,_Rügen,_Binz,_Hochbetrieb_am_Strand.jpg
+FOTO | 7:08–7:11 | Bundesarchiv Bild 183-1985-0822-416, Camping in Prerow auf dem Darß.jpg | Jürgen Sindermann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0822-416,_Camping_in_Prerow_auf_dem_Darß.jpg (beschnitten)
+FOTO | 7:11–7:16 | Kap Arkona 2012 edit.jpg | Felix König | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Kap_Arkona_2012_edit.jpg
 MODELL | 7:16–7:20 | eigenes 3D-Modell aus Code (auf24), Rekonstruktion
 FOTO | 7:20–7:25 | RügenFisch Sassnitz 2019-10-29 F26a.jpg | Gerd Fahrenhorst | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:RügenFisch_Sassnitz_2019-10-29_F26a.jpg
 MODELL | 7:25–7:32 | eigenes 3D-Modell aus Code (wr24), Rekonstruktion
@@ -276,7 +276,7 @@ MODELL | 21:22–21:25 | eigenes 3D-Modell aus Code (wr9), Rekonstruktion
 KI | 21:25–21:30 | KI-Illustration, nachgestellte Szene ohne echte Personen (n09_nougat)
 FOTO | 21:30–21:35 | 30234-Meißen-1980-Weihnachtsmarkt-Brück & Sohn Kunstverlag.jpg | Brück &amp; Sohn Kunstverlag Meißen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:30234-Meißen-1980-Weihnachtsmarkt-Brück_&_Sohn_Kunstverlag.jpg
 FOTO | 21:35–21:39 | Schmalkalden 3.jpg | Aschroet | CC0 | https://commons.wikimedia.org/wiki/File:Schmalkalden_3.jpg
-FOTO | 21:39–21:43 | Bundesarchiv Bild 183-1982-0730-409, Vogtland, Jugendliche beim Camping.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1982-0730-409,_Vogtland,_Jugendliche_beim_Camping.jpg
+FOTO | 21:39–21:43 | Bundesarchiv Bild 183-1987-0514-063, Friedensfahrt, Fahrerfeld.jpg | Jan Peter Kasper | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0514-063,_Friedensfahrt,_Fahrerfeld.jpg
 FOTO | 21:43–21:47 | Ehemaliges HUSSEL Confiserie Geschäft, Niederstraße 73 in Neuss.jpg | Paintdog | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ehemaliges_HUSSEL_Confiserie_Geschäft,_Niederstraße_73_in_Neuss.jpg
 VIDEO | 21:47–21:50 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 56:46, zugeschnitten und aufgehellt
 VIDEO | 21:50–21:56 | Heiligenstadt, 1994 | Key B. Hacker, Manfred L. Schuermann: EX-DDR Nachlese - Besuche 1989 - 1991 - 1994 | CC0 1.0 | https://archive.org/details/Ex-ddrNachlese-Besuche1989-1991-1994 | Quelle ab 53:26, zugeschnitten und aufgehellt
@@ -298,7 +298,7 @@ FOTO | 23:00–23:05 | Bundesarchiv Bild 183-Z0102-009, Maschinenbaubetrieb Mans
 FOTO | 23:05–23:11 | Bundesarchiv Bild 183-1984-1120-330, Schwermaschinenbau "Heinrich Rau" Wildau, Jugendbrigade.jpg | Bundesarchiv, Fotograf unbekannt | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1984-1120-330,_Schwermaschinenbau_"Heinrich_Rau"_Wildau,_Jugendbrigade.jpg
 MODELL | 23:11–23:14 | eigenes 3D-Modell aus Code (auf8), Rekonstruktion
 KI | 23:14–23:18 | KI-Illustration, nachgestellte Szene ohne echte Personen (n07_waesche)
-FOTO | 23:18–23:21 | Bundesarchiv Bild 183-U0410-026, Flöha, Schwatz beim Wäschetrocknen.jpg | Wolfgang Thieme | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-U0410-026,_Flöha,_Schwatz_beim_Wäschetrocknen.jpg
+FOTO | 23:18–23:21 | Fotothek df ps 0001368 Wäsche ^ Wäscheleinen ^ Wohnhäuser.jpg | Richard Peter | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Fotothek_df_ps_0001368_Wäsche_^_Wäscheleinen_^_Wohnhäuser.jpg
 FOTO | 23:21–23:26 | 2014 DDR-Waschmittel.jpg | Derbrauni | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2014_DDR-Waschmittel.jpg
 MODELL | 23:26–23:29 | eigenes 3D-Modell aus Code (wr7), Rekonstruktion
 GRAFIK | 23:29–23:34 | eigene Grafik (n07_anteil), Zahlen siehe Quellen
